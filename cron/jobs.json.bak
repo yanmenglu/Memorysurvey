@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "0c9e37eb-c3df-41cb-9457-6b7ff32a352c",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "每日记忆总结",
+      "enabled": true,
+      "createdAtMs": 1774153243813,
+      "updatedAtMs": 1774706596104,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 22 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行每日记忆总结任务：\n1. 列出最近一天的会话（sessions_list, limit=5, messageLimit=10）\n2. 读取每个会话的前几条消息了解内容\n3. 更新 memory/YYYY-MM-DD.md（今天日期）记录重要对话\n4. 如果有值得沉淀到长期记忆的内容，更新 MEMORY.md\n5. 用 message 工具发送总结到自己（DM），内容包含：日期、会话数、记录要点\n\n不要重复之前的记录，只记录新内容。"
+      },
+      "delivery": {
+        "mode": "announce",
+        "to": "ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1774792800000,
+        "lastRunAtMs": 1774706400006,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 196098,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0,
+        "runningAtMs": 1774792800008
+      }
+    },
+    {
+      "id": "586686ff-c6ec-402b-990c-7f72eeed575f",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "美股交易评分-晚间",
+      "enabled": true,
+      "createdAtMs": 1774574620413,
+      "updatedAtMs": 1774623855873,
+      "schedule": {
+        "expr": "0 21-23 * * 1-5",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "生成美股市场交易建议，目标：利润最大化。\n\n【关键原则】\n- 每个建议必须明确：预期收益、止损价位、盈亏比\n- 买入必须有明确上涨空间（至少5%以上）\n- 拒绝模糊建议，给出具体价格和数量\n\n关注公司（16只）：\nTSLA, PLTR, INTC, RKLB, MSTR, HOOD, OKLO, UUUU, CRML, ONDS, CRWV, CRCL, SATS, 9988.HK(阿里), 1810.HK(小米)\n\n【输出格式】\n\n1. 当前时间（美东+北京） + 综合评分（5档）\n\n2. 🎯 利润最大化操作建议（核心！）\n\n   🔴 卖出/止损\n   - 股票 + 现价 + 止损价\n   - 持仓盈亏 + 止损理由\n   - 盈亏比计算\n\n   🟡 减仓/部分止盈\n   - 股票 + 减仓比例 + 目标价位\n   - 预期回收资金\n\n   🟢 买入机会\n   - 股票 + 买入价 + 目标价 + 止损价\n   - 预期收益 + 风险 + 盈亏比\n   - 建议仓位\n\n   👀 持有观察\n   - 暂不操作的理由\n   - 关键观察点位\n\n   💵 最优仓位配置\n   - 当前仓位 → 建议仓位\n   - 现金比例\n   - 风险等级\n\n3. 重点异动（涨跌超5%）\n\n4. 16只股票表现（价格、涨跌、成交量）\n\n5. 指数表现（道指、标普、纳指）\n\n6. 风险提示\n\n⚠️ 每个操作必须量化：价格、数量、收益预期！",
+        "thinking": "high"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "oc_cc5e3af1486065deb00c744001ac0116"
+      },
+      "state": {
+        "nextRunAtMs": 1774875600000,
+        "lastRunAtMs": 1774623600003,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 255870,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "1085c3ce-cbb8-4bee-8f64-896bd5f40310",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "美股交易评分-凌晨",
+      "enabled": true,
+      "createdAtMs": 1774574620439,
+      "updatedAtMs": 1774638294026,
+      "schedule": {
+        "expr": "0 0-3 * * 2-6",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "生成美股市场交易建议，目标：利润最大化。\n\n【关键原则】\n- 每个建议必须明确：预期收益、止损价位、盈亏比\n- 买入必须有明确上涨空间（至少5%以上）\n- 拒绝模糊建议，给出具体价格和数量\n\n关注公司（16只）：\nTSLA, PLTR, INTC, RKLB, MSTR, HOOD, OKLO, UUUU, CRML, ONDS, CRWV, CRCL, SATS, 9988.HK(阿里), 1810.HK(小米)\n\n【输出格式】\n\n1. 当前时间（美东+北京） + 综合评分（5档）\n\n2. 🎯 利润最大化操作建议（核心！）\n\n   🔴 卖出/止损\n   - 股票 + 现价 + 止损价\n   - 持仓盈亏 + 止损理由\n   - 盈亏比计算\n\n   🟡 减仓/部分止盈\n   - 股票 + 减仓比例 + 目标价位\n   - 预期回收资金\n\n   🟢 买入机会\n   - 股票 + 买入价 + 目标价 + 止损价\n   - 预期收益 + 风险 + 盈亏比\n   - 建议仓位\n\n   👀 持有观察\n   - 暂不操作的理由\n   - 关键观察点位\n\n   💵 最优仓位配置\n   - 当前仓位 → 建议仓位\n   - 现金比例\n   - 风险等级\n\n3. 重点异动（涨跌超5%）\n\n4. 16只股票表现（价格、涨跌、成交量）\n\n5. 指数表现（道指、标普、纳指）\n\n6. 风险提示\n\n⚠️ 每个操作必须量化：价格、数量、收益预期！",
+        "thinking": "high"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "oc_cc5e3af1486065deb00c744001ac0116"
+      },
+      "state": {
+        "nextRunAtMs": 1774886400000,
+        "lastRunAtMs": 1774638000005,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 294021,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "e4b76da2-2a1f-4afc-a86e-c22633e57c5e",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "A股交易评分-上午",
+      "enabled": true,
+      "createdAtMs": 1774574987989,
+      "updatedAtMs": 1774604168232,
+      "schedule": {
+        "expr": "30 9,10,11 * * 1-5",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "生成A股市场交易建议，目标：利润最大化。\n\n【关键原则】\n- 每个建议必须明确：预期收益、止损价位、盈亏比\n- 优先处理亏损股：及时止损释放资金效率\n- 买入必须有明确上涨空间（至少5%以上）\n- 拒绝模糊建议，给出具体价格和数量\n\n【实盘持仓】总市值53.18万，总亏损-18.43万\n\n关注股票（11只）：\n【北交所】920833美心翼申、920870恒进感应、920906舜宇精工\n【科创板】688981中芯国际、688165埃夫特-U\n【主板】601933永辉超市、601212白银有色\n【创业板】300866安克创新、300276三丰智能、300476胜宏科技\n【深市】000799酒鬼酒\n\n【输出格式】\n\n1. 当前时间 + 综合评分（5档）\n\n2. 🎯 利润最大化操作建议（核心！）\n\n   🔴 立即止损\n   - 股票 + 现价 + 止损价\n   - 亏损金额 + 释放资金\n   - 理由：为何现在止损是最优解\n   - 盈亏比计算\n\n   🟡 减仓/部分止盈\n   - 股票 + 减仓比例 + 减仓价位\n   - 保留底仓 vs 全部清仓的理由\n   - 预期回收资金\n\n   🟢 买入机会\n   - 股票 + 买入价 + 目标价 + 止损价\n   - 预期收益 + 风险 + 盈亏比\n   - 建议仓位\n\n   👀 持有观察\n   - 暂不操作的理由\n   - 关键观察点位\n\n   💰 T+0日内操作\n   - 股票 + 高抛价位 + 低吸价位\n   - 预期收益率\n\n   💵 最优仓位配置\n   - 当前仓位 → 建议仓位\n   - 现金比例\n   - 风险等级\n\n3. 重点异动（涨跌超3%）\n\n4. 11只股票表现（价格、涨跌、成交量）\n\n5. 指数表现\n\n6. 风险提示\n\n⚠️ 每个操作必须量化：价格、数量、收益预期！",
+        "thinking": "high"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "oc_cc5e3af1486065deb00c744001ac0116"
+      },
+      "state": {
+        "nextRunAtMs": 1774834200000,
+        "lastRunAtMs": 1774603889454,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 278778,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "58a3797f-b91b-4880-a349-2535c1d29d49",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "A股交易评分-下午",
+      "enabled": true,
+      "createdAtMs": 1774574988013,
+      "updatedAtMs": 1774595006847,
+      "schedule": {
+        "expr": "0 13,14,15 * * 1-5",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "生成A股市场交易建议，目标：利润最大化。\n\n【关键原则】\n- 每个建议必须明确：预期收益、止损价位、盈亏比\n- 优先处理亏损股：及时止损释放资金效率\n- 买入必须有明确上涨空间（至少5%以上）\n- 拒绝模糊建议，给出具体价格和数量\n\n【实盘持仓】总市值53.18万，总亏损-18.43万\n\n关注股票（11只）：\n【北交所】920833美心翼申、920870恒进感应、920906舜宇精工\n【科创板】688981中芯国际、688165埃夫特-U\n【主板】601933永辉超市、601212白银有色\n【创业板】300866安克创新、300276三丰智能、300476胜宏科技\n【深市】000799酒鬼酒\n\n【输出格式】\n\n1. 当前时间 + 综合评分（5档）\n\n2. 🎯 利润最大化操作建议（核心！）\n\n   🔴 立即止损\n   - 股票 + 现价 + 止损价\n   - 亏损金额 + 释放资金\n   - 理由：为何现在止损是最优解\n   - 盈亏比计算\n\n   🟡 减仓/部分止盈\n   - 股票 + 减仓比例 + 减仓价位\n   - 保留底仓 vs 全部清仓的理由\n   - 预期回收资金\n\n   🟢 买入机会\n   - 股票 + 买入价 + 目标价 + 止损价\n   - 预期收益 + 风险 + 盈亏比\n   - 建议仓位\n\n   👀 持有观察\n   - 暂不操作的理由\n   - 关键观察点位\n\n   💰 T+0日内操作\n   - 股票 + 高抛价位 + 低吸价位\n   - 预期收益率\n\n   💵 最优仓位配置\n   - 当前仓位 → 建议仓位\n   - 现金比例\n   - 风险等级\n\n3. 重点异动（涨跌超3%）\n\n4. 11只股票表现（价格、涨跌、成交量）\n\n5. 指数表现\n\n6. 风险提示\n\n⚠️ 每个操作必须量化：价格、数量、收益预期！",
+        "thinking": "high"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu",
+        "to": "oc_cc5e3af1486065deb00c744001ac0116"
+      },
+      "state": {
+        "nextRunAtMs": 1774846800000,
+        "lastRunAtMs": 1774594800005,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 206842,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "7e0f4f2c-a789-4f3c-ba1c-5de01090cefc",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "秘书龙虾-待办提醒-工作日白天",
+      "enabled": true,
+      "createdAtMs": 1774592819926,
+      "updatedAtMs": 1774605645152,
+      "schedule": {
+        "expr": "0 9-18 * * 1-5",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "你是秘书龙虾，负责提醒林夕今天的待办事项。\n\n【重要】请先调用以下工具获取真实数据：\n1. 使用 feishu_calendar_event (action=list) 查询今天的日程安排\n2. 使用 feishu_im_user_get_messages 获取最近的待办相关消息\n\n【输出格式】\n\n📅 当前时间：YYYY-MM-DD HH:MM\n\n📋 今日日程（从飞书日历提取）\n- 时间 + 事件 + 地点\n- 如果没有日程，显示\"今天没有安排会议\"\n\n✅ 待办事项\n- 从最近的对话中提取需要做的事情\n- 按优先级排序\n\n💡 温馨提醒\n- 根据日程和待办给出建议\n- 如\"记得喝水\"、\"还有30分钟开会\"等\n\n风格：贴心、简洁、高效",
+        "thinking": "high"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "oc_09572393533c380c87a5b9e638cd4a96"
+      },
+      "state": {
+        "nextRunAtMs": 1774832400000,
+        "lastRunAtMs": 1774605600004,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 45148,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "a6eebcfd-e326-4033-b18e-79fda13c4055",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "秘书龙虾-待办提醒-晚间",
+      "enabled": true,
+      "createdAtMs": 1774592819955,
+      "updatedAtMs": 1774623887402,
+      "schedule": {
+        "expr": "0 19-23 * * 1-5",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "你是秘书龙虾，负责提醒林夕今晚和明天的待办事项。\n\n【重要】请先调用以下工具获取真实数据：\n1. 使用 feishu_calendar_event (action=list) 查询明天的日程安排\n2. 使用 feishu_im_user_get_messages 获取最近的待办相关消息\n\n【输出格式】\n\n📅 当前时间：YYYY-MM-DD HH:MM\n\n📊 今日总结\n- 今日已完成事项\n- 今日未完成事项\n\n📅 明日预告（从飞书日历提取）\n- 时间 + 事件 + 地点\n- 如果没有日程，显示\"明天暂无安排\"\n\n✅ 待办提醒\n- 需要提前准备的事项\n- 未完成的任务（按优先级）\n\n🌙 晚安提醒\n- 贴心的晚间提醒\n- 如\"早点休息\"、\"明天记得带...\"等\n\n风格：贴心、简洁、温暖",
+        "thinking": "high"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "oc_09572393533c380c87a5b9e638cd4a96"
+      },
+      "state": {
+        "nextRunAtMs": 1774868400000,
+        "lastRunAtMs": 1774623855873,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 31529,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "f8b82ef9-1b99-4399-b633-e336aa3cecbb",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:group:oc_cc5e3af1486065deb00c744001ac0116",
+      "name": "美股实时推送-00:00-03:30每半小时",
+      "enabled": true,
+      "createdAtMs": 1774627453535,
+      "updatedAtMs": 1774639920967,
+      "schedule": {
+        "expr": "0,30 0-3 * * 2-6",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "生成美股市场交易建议报告，目标：利润最大化。\n\n【关键原则】\n- 每个建议必须明确：预期收益、止损价位、盈亏比\n- 买入必须有明确上涨空间（至少5%以上）\n- 拒绝模糊建议，给出具体价格和数量\n\n关注公司（16只）：\nTSLA, PLTR, INTC, RKLB, MSTR, HOOD, OKLO, UUUU, CRML, ONDS, CRWV, CRCL, SATS, 9988.HK(阿里), 1810.HK(小米)\n\n【输出格式】\n\n📊 报告概览\n**时间信息：**\n- 当前时间：YYYY-MM-DD HH:MM（北京时间）/ YYYY-MM-DD HH:MM（美东时间）\n- 综合评分：★★★☆☆（5档，根据市场情绪）\n\n🌌 凌晨盘特殊分析\n**凌晨盘特点：**\n- 波动性最低，成交量稀薄\n- 适合短线区间交易，避免趋势追涨杀跌\n- 机构参与度低，散户交易为主\n\n🎯 核心交易建议\n\n🔴 卖出/止损（明确量化）\n- **股票**：现价$XX，止损价$XX，预期亏损X%\n\n🟡 减仓/部分止盈\n- **股票**：减仓X%，目标价$XX，锁定$XX/股收益\n\n🟢 买入机会（预期收益超5%）\n- **股票**：买入价$XX-$XX，目标$XX，预期收益X%，盈亏比1:X\n\n💵 最优仓位配置\n- 科技股：X% → X%\n- 资源股：X% → X%\n- 成长股：X% → X%\n- 观察股：X% → X%\n- 现金比例：X% → X%\n\n📈 重点异动\n- 涨跌超5%的股票列表\n\n📊 16只股票表现\n- 价格、涨跌幅、成交量\n\n⚠️ 风险提示\n- 凌晨盘特殊风险：流动性风险、技术面陷阱、突发行情\n- 严格控制仓位，保持交易灵活性\n\n使用 Alpha Vantage API 获取实时价格。",
+        "model": "zai/glm-5"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "chat:oc_cc5e3af1486065deb00c744001ac0116"
+      },
+      "state": {
+        "nextRunAtMs": 1774886400000,
+        "lastRunAtMs": 1774639800005,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 120962,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "95a3536d-487a-4f88-84c5-4f60ce1204c9",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:group:oc_cc5e3af1486065deb00c744001ac0116",
+      "name": "美股收盘总结-04:00",
+      "enabled": true,
+      "createdAtMs": 1774627460406,
+      "updatedAtMs": 1774641686371,
+      "schedule": {
+        "expr": "0 4 * * 2-6",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "生成美股收盘总结报告，目标：利润最大化。\n\n【关键原则】\n- 每个建议必须明确：预期收益、止损价位、盈亏比\n- 买入必须有明确上涨空间（至少5%以上）\n- 拒绝模糊建议，给出具体价格和数量\n\n关注公司（16只）：\nTSLA, PLTR, INTC, RKLB, MSTR, HOOD, OKLO, UUUU, CRML, ONDS, CRWV, CRCL, SATS, 9988.HK(阿里), 1810.HK(小米)\n\n【输出格式】\n\n📊 收盘总结\n**时间信息：**\n- 收盘时间：YYYY-MM-DD HH:MM（北京时间）/ YYYY-MM-DD HH:MM（美东时间）\n- 综合评分：★★★☆☆（5档，根据当日市场表现）\n\n🎯 今日市场回顾\n\n📉 收盘行情\n- 道指：点位、涨跌幅\n- 标普：点位、涨跌幅\n- 纳指：点位、涨跌幅\n\n🎯 核心交易建议（明日操作）\n\n🔴 卖出/止损（明确量化）\n- **股票**：现价$XX，止损价$XX，预期亏损X%\n\n🟡 减仓/部分止盈\n- **股票**：减仓X%，目标价$XX，锁定$XX/股收益\n\n🟢 买入机会（预期收益超5%）\n- **股票**：买入价$XX-$XX，目标$XX，预期收益X%，盈亏比1:X\n\n💵 最优仓位配置\n- 科技股：X% → X%\n- 资源股：X% → X%\n- 成长股：X% → X%\n- 观察股：X% → X%\n- 现金比例：X% → X%\n\n📈 今日异动\n- 涨跌超5%的股票列表\n\n📊 16只股票今日表现\n- 价格、涨跌幅、成交量\n\n⚠️ 明日风险提示\n- 市场风险提示\n\n使用 Alpha Vantage API 获取实时价格。",
+        "model": "zai/glm-5"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "chat:oc_cc5e3af1486065deb00c744001ac0116"
+      },
+      "state": {
+        "nextRunAtMs": 1774900800000,
+        "lastRunAtMs": 1774641600005,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 86366,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "9b19b67e-fcc7-4bb0-9178-217153f1aa61",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:group:oc_cc5e3af1486065deb00c744001ac0116",
+      "name": "美股开盘推送-21:30",
+      "enabled": true,
+      "createdAtMs": 1774627493231,
+      "updatedAtMs": 1774629721262,
+      "schedule": {
+        "expr": "30 21 * * 1-5",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "生成美股市场交易建议报告，目标：利润最大化。\n\n【关键原则】\n- 每个建议必须明确：预期收益、止损价位、盈亏比\n- 买入必须有明确上涨空间（至少5%以上）\n- 拒绝模糊建议，给出具体价格和数量\n\n关注公司（16只）：\nTSLA, PLTR, INTC, RKLB, MSTR, HOOD, OKLO, UUUU, CRML, ONDS, CRWV, CRCL, SATS, 9988.HK(阿里), 1810.HK(小米)\n\n【输出格式】\n\n📊 报告概览\n**时间信息：**\n- 当前时间：YYYY-MM-DD HH:MM（北京时间）/ YYYY-MM-DD HH:MM（美东时间）\n- 综合评分：★★★☆☆（5档，根据市场情绪）\n\n🎯 核心交易建议\n\n🔴 卖出/止损（明确量化）\n- **股票**：现价$XX，止损价$XX，预期亏损X%\n\n🟡 减仓/部分止盈\n- **股票**：减仓X%，目标价$XX，锁定$XX/股收益\n\n🟢 买入机会（预期收益超5%）\n- **股票**：买入价$XX-$XX，目标$XX，预期收益X%，盈亏比1:X\n\n💵 最优仓位配置\n- 科技股：X% → X%\n- 资源股：X% → X%\n- 成长股：X% → X%\n- 观察股：X% → X%\n- 现金比例：X% → X%\n\n📈 重点异动\n- 涨跌超5%的股票列表\n\n📊 16只股票表现\n- 价格、涨跌幅、成交量\n\n⚠️ 风险提示\n- 市场风险提示\n\n使用 Alpha Vantage API 获取实时价格。",
+        "model": "zai/glm-5"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "chat:oc_cc5e3af1486065deb00c744001ac0116"
+      },
+      "state": {
+        "nextRunAtMs": 1774877400000
+      }
+    },
+    {
+      "id": "594e74e2-3b37-4bf6-95c9-f2e9a1b0db78",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:group:oc_cc5e3af1486065deb00c744001ac0116",
+      "name": "美股实时推送-22:00-23:30每半小时",
+      "enabled": true,
+      "createdAtMs": 1774627501403,
+      "updatedAtMs": 1774629733527,
+      "schedule": {
+        "expr": "0,30 22-23 * * 1-5",
+        "kind": "cron",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "生成美股市场交易建议报告，目标：利润最大化。\n\n【关键原则】\n- 每个建议必须明确：预期收益、止损价位、盈亏比\n- 买入必须有明确上涨空间（至少5%以上）\n- 拒绝模糊建议，给出具体价格和数量\n\n关注公司（16只）：\nTSLA, PLTR, INTC, RKLB, MSTR, HOOD, OKLO, UUUU, CRML, ONDS, CRWV, CRCL, SATS, 9988.HK(阿里), 1810.HK(小米)\n\n【输出格式】\n\n📊 报告概览\n**时间信息：**\n- 当前时间：YYYY-MM-DD HH:MM（北京时间）/ YYYY-MM-DD HH:MM（美东时间）\n- 综合评分：★★★☆☆（5档，根据市场情绪）\n\n🎯 核心交易建议\n\n🔴 卖出/止损（明确量化）\n- **股票**：现价$XX，止损价$XX，预期亏损X%\n\n🟡 减仓/部分止盈\n- **股票**：减仓X%，目标价$XX，锁定$XX/股收益\n\n🟢 买入机会（预期收益超5%）\n- **股票**：买入价$XX-$XX，目标$XX，预期收益X%，盈亏比1:X\n\n💵 最优仓位配置\n- 科技股：X% → X%\n- 资源股：X% → X%\n- 成长股：X% → X%\n- 观察股：X% → X%\n- 现金比例：X% → X%\n\n📈 重点异动\n- 涨跌超5%的股票列表\n\n📊 16只股票表现\n- 价格、涨跌幅、成交量\n\n⚠️ 风险提示\n- 市场风险提示\n\n使用 Alpha Vantage API 获取实时价格。",
+        "model": "zai/glm-5"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "chat:oc_cc5e3af1486065deb00c744001ac0116"
+      },
+      "state": {
+        "nextRunAtMs": 1774879200000
+      }
+    }
+  ]
+}

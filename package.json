@@ -9,5 +9,16 @@
   },
   "engines": {
     "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "clawfin-agent": "^1.0.0",
+    "clawhub": "^0.8.0",
+    "openclaw-aegis-notes": "^1.0.6",
+    "openclaw-memory-smart": "^1.0.0",
+    "openclaw-pawpad": "^0.1.4",
+    "openclaw-smart-calendar": "^2.0.0",
+    "openclaw-trading-assistant": "^1.3.2",
+    "stock-sdk-mcp": "^0.0.2",
+    "team-ops": "^0.1.1"
   }
 }

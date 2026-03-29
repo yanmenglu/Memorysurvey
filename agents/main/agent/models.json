@@ -1,0 +1,97 @@
+{
+  "providers": {
+    "miaoda": {
+      "baseUrl": "https://innerapi.aiforce.cloud/innerapi/api/v1/sgw/model/proxy",
+      "apiKey": "secretref-managed",
+      "api": "openai-completions",
+      "headers": {
+        "x-api-key": "secretref-managed"
+      },
+      "models": [
+        {
+          "id": "miaoda-model-auto",
+          "name": "妙搭",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 8192,
+          "api": "openai-completions"
+        },
+        {
+          "id": "miaoda-auto-multimodal",
+          "name": "妙搭多模态",
+          "reasoning": false,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 8192,
+          "api": "openai-completions"
+        }
+      ]
+    },
+    "volcengine": {
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/coding/v3",
+      "apiKey": "secretref-managed",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "minimax-m2.5",
+          "name": "MiniMax M2.5",
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 8192,
+          "reasoning": false,
+          "api": "openai-completions"
+        }
+      ]
+    },
+    "zai": {
+      "baseUrl": "https://open.bigmodel.cn/api/coding/paas/v4",
+      "apiKey": "secretref-managed",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "glm-5",
+          "name": "GLM5",
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 128000,
+          "maxTokens": 8192,
+          "reasoning": false,
+          "api": "openai-completions"
+        }
+      ]
+    }
+  }
+}
