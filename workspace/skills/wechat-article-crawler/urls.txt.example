@@ -1,0 +1,7 @@
+# 微信公众号文章 URL 列表
+# 每行一个 URL，以 # 开头的行会被忽略
+
+# 示例（请替换为实际 URL）：
+# https://mp.weixin.qq.com/s/xxxxx1
+# https://mp.weixin.qq.com/s/xxxxx2
+# https://mp.weixin.qq.com/s/xxxxx3
