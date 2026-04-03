@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.3.8",
-    "lastTouchedAt": "2026-03-21T03:54:08.085Z"
+    "lastTouchedAt": "2026-03-29T21:56:21.371Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -90,7 +90,9 @@
           {
             "id": "glm-5",
             "name": "GLM5",
-            "input": ["text"],
+            "input": [
+              "text"
+            ],
             "cost": {
               "input": 0,
               "output": 0,
@@ -490,12 +492,6 @@
       },
       "openclaw-aegis-notes": {
         "enabled": true
-      },
-      "secretary-lobster": {
-        "enabled": true
-      },
-      "investment-lobster": {
-        "enabled": true
       }
     }
   },
@@ -503,7 +499,8 @@
     "allow": [
       "openclaw-lark",
       "feishu-greeting",
-      "miaoda-keepalive"
+      "miaoda-keepalive",
+      "openclaw-extension-miaoda"
     ],
     "entries": {
       "feishu": {
@@ -524,6 +521,17 @@
       "miaoda-keepalive": {
         "enabled": true,
         "config": {}
+      },
+      "openclaw-extension-miaoda": {
+        "enabled": true,
+        "config": {
+          "greeting": {
+            "message": "👋 Hi，我是**许林夕的 OpenClaw**，一只生活在飞书里的 🦞 小龙虾，我已准备就绪，有什么需要帮忙的随时说~ \n > 学习[OpenClaw x 飞书官方修炼指南](https://larkcommunity.feishu.cn/wiki/GGJPwJ2IfiTynVk2Vy4cZbRvn2f)，了解如何更高效的与我交流",
+            "targets": [
+              "ou_0ab8ee0d3dc3765fcfb148c73c5b531e"
+            ]
+          }
+        }
       }
     },
     "installs": {
@@ -547,6 +555,19 @@
       "miaoda-keepalive": {
         "source": "path",
         "installPath": "./extensions/miaoda-keepalive"
+      },
+      "openclaw-extension-miaoda": {
+        "source": "npm",
+        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.2",
+        "installPath": "/home/gem/workspace/agent/extensions/openclaw-extension-miaoda",
+        "version": "1.0.2",
+        "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
+        "resolvedVersion": "1.0.2",
+        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.2",
+        "integrity": "sha512-RPeRfMsyk6JRAwdUgVcblxxgPxgcnixKQU850qKcRPEaWIEAM8K6lT+BnoaE8J9vy/ERBhDr1yZFugIFHlDlTw==",
+        "shasum": "b7357c506df0b3826826de48e0ad7c285013fd3a",
+        "resolvedAt": "2026-03-29T21:56:15.555Z",
+        "installedAt": "2026-03-29T21:56:15.579Z"
       }
     }
   }

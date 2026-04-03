@@ -44,7 +44,7 @@
       "name": "秘书龙虾-待办提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879173,
-      "updatedAtMs": 1775194495324,
+      "updatedAtMs": 1775203549829,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 9-18 * * 1-5",
@@ -64,15 +64,15 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1775196251703,
-        "lastRunAtMs": 1775194451706,
+        "nextRunAtMs": 1775205251703,
+        "lastRunAtMs": 1775203451705,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 43618,
+        "lastDurationMs": 98124,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
-        "runningAtMs": 1775196251706
+        "runningAtMs": 1775205251704
       }
     },
     {

@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.3.8",
-    "lastTouchedAt": "2026-03-29T21:56:16.167Z"
+    "lastTouchedAt": "2026-03-29T21:56:30.580Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -498,7 +498,6 @@
   "plugins": {
     "allow": [
       "openclaw-lark",
-      "feishu-greeting",
       "miaoda-keepalive",
       "openclaw-extension-miaoda"
     ],
@@ -509,21 +508,20 @@
       "openclaw-lark": {
         "enabled": true
       },
-      "feishu-greeting": {
-        "enabled": true,
-        "config": {
-          "message": "👋 Hi，我是**许林夕的 OpenClaw**，一只生活在飞书里的 🦞 小龙虾，我已准备就绪，有什么需要帮忙的随时说~ \n > 学习[OpenClaw x 飞书官方修炼指南](https://larkcommunity.feishu.cn/wiki/GGJPwJ2IfiTynVk2Vy4cZbRvn2f)，了解如何更高效的与我交流",
-          "targets": [
-            "ou_0ab8ee0d3dc3765fcfb148c73c5b531e"
-          ]
-        }
-      },
       "miaoda-keepalive": {
         "enabled": true,
         "config": {}
       },
       "openclaw-extension-miaoda": {
-        "enabled": true
+        "enabled": true,
+        "config": {
+          "greeting": {
+            "message": "👋 Hi，我是**许林夕的 OpenClaw**，一只生活在飞书里的 🦞 小龙虾，我已准备就绪，有什么需要帮忙的随时说~ \n > 学习[OpenClaw x 飞书官方修炼指南](https://larkcommunity.feishu.cn/wiki/GGJPwJ2IfiTynVk2Vy4cZbRvn2f)，了解如何更高效的与我交流",
+            "targets": [
+              "ou_0ab8ee0d3dc3765fcfb148c73c5b531e"
+            ]
+          }
+        }
       }
     },
     "installs": {
@@ -539,10 +537,6 @@
         "shasum": "2ce8efc9bb8814aaa5d6019d2eee4ed856712756",
         "resolvedAt": "2026-03-12T03:34:30.017Z",
         "installedAt": "2026-03-12T03:34:36.726Z"
-      },
-      "feishu-greeting": {
-        "source": "path",
-        "installPath": "./extensions/feishu-greeting"
       },
       "miaoda-keepalive": {
         "source": "path",
