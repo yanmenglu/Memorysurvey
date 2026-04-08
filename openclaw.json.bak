@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.3.24",
-    "lastTouchedAt": "2026-04-03T06:26:49.372Z"
+    "lastTouchedVersion": "2026.3.8",
+    "lastTouchedAt": "2026-04-03T08:42:00.209Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -268,7 +268,8 @@
     "bind": "loopback",
     "controlUi": {
       "allowedOrigins": [
-        "https://acn538b0ot9x-app_4jr86cgsvdn96-1859934282253475.aiforce.run"
+        "https://acn538b0ot9x-app_4jr86cgsvdn96-1859934282253475.aiforce.run",
+        "https://miaoda.feishu.cn"
       ],
       "dangerouslyDisableDeviceAuth": true
     },
@@ -536,15 +537,15 @@
       "openclaw-extension-miaoda": {
         "source": "npm",
         "spec": "@lark-apaas/openclaw-extension-miaoda",
-        "installPath": "/home/gem/workspace/agent/extensions/openclaw-extension-miaoda",
+        "installPath": "./extensions/openclaw-extension-miaoda",
         "version": "1.0.4",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
         "resolvedVersion": "1.0.4",
         "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.4",
         "integrity": "sha512-FuvMO7y1PtWCGy5r/UtDL1+oUCqg/b5YRoGNDGQ33gMThhuqgeox87579hB0Evih5LHaaadJk2NjZNBWT60Ong==",
         "shasum": "96a1718f0250326431fec033f219c76987b59229",
-        "resolvedAt": "2026-04-03T06:26:48.839Z",
-        "installedAt": "2026-04-03T06:26:49.296Z"
+        "resolvedAt": "2026-04-03T08:41:54.789Z",
+        "installedAt": "2026-04-03T08:41:55.002Z"
       }
     }
   }

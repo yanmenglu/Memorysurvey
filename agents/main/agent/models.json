@@ -2,7 +2,7 @@
   "providers": {
     "miaoda": {
       "baseUrl": "https://innerapi.aiforce.cloud/innerapi/api/v1/sgw/model/proxy",
-      "apiKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxNzQ4NjcxNDkwX2FwcF80anI4NmNnc3Zkbjk2X3ByZXZpZXciLCJleHAiOjE3NzUyNjQzMjUsIm5iZiI6MTc3NTE3NzkyNSwiaWF0IjoxNzc1MTc3OTI1LCJqdGkiOiI3OGRkYjIyOC04MjUxLTNjYmUtMDkzZi1hZjg5MDZlNjA3NWEiLCJ0ZW5hbnRfaWQiOjE3NDg2NzE0OTAsInVzZXJfaWQiOjE4NTk5NjUyMDg1MjMxOTUsImFwcF9pZCI6ImFwcF80anI4NmNnc3Zkbjk2IiwiYXBwX2VudiI6InByZXZpZXciLCJhY2Nlc3Nfa2V5IjoiMTc0ODY3MTQ5MF9hcHBfNGpyODZjZ3N2ZG45Nl9wcmV2aWV3Iiwic2FuZGJveF9pZCI6IjE4NTk5MzQyODIyNTM0NzUifQ.-6OwIEJlRJl4sW_LG1Hc-9lFe1yE0O3VzoZDgbEyMC0",
+      "apiKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxNzQ4NjcxNDkwX2FwcF80anI4NmNnc3Zkbjk2X3ByZXZpZXciLCJleHAiOjE3NzU5MDE2NTQsIm5iZiI6MTc3NTY0MjQ1NCwiaWF0IjoxNzc1NjQyNDU0LCJqdGkiOiI1OTIwZDI4ZC1mZDBmLTU4NjItZTAxOS1iOTYwZTIwODg5NmYiLCJ0ZW5hbnRfaWQiOjE3NDg2NzE0OTAsInVzZXJfaWQiOjE4NTk5NjUyMDg1MjMxOTUsImFwcF9pZCI6ImFwcF80anI4NmNnc3Zkbjk2IiwiYXBwX2VudiI6InByZXZpZXciLCJhY2Nlc3Nfa2V5IjoiMTc0ODY3MTQ5MF9hcHBfNGpyODZjZ3N2ZG45Nl9wcmV2aWV3Iiwic2FuZGJveF9pZCI6IjE4NTk5MzQyODIyNTM0NzUifQ.9k1mxmN1lQEQIszcu-ejEN2XE_yHOTcFmQLD_fqvQJk",
       "api": "openai-completions",
       "headers": {
         "x-api-key": "1748671490_app_4jr86cgsvdn96_preview"
@@ -11,6 +11,7 @@
         {
           "id": "miaoda-model-auto",
           "name": "妙搭",
+          "api": "openai-completions",
           "reasoning": false,
           "input": [
             "text"
@@ -22,12 +23,12 @@
             "cacheWrite": 0
           },
           "contextWindow": 200000,
-          "maxTokens": 8192,
-          "api": "openai-completions"
+          "maxTokens": 8192
         },
         {
           "id": "miaoda-auto-multimodal",
           "name": "妙搭多模态",
+          "api": "openai-completions",
           "reasoning": false,
           "input": [
             "text",
@@ -40,8 +41,94 @@
             "cacheWrite": 0
           },
           "contextWindow": 200000,
-          "maxTokens": 8192,
-          "api": "openai-completions"
+          "maxTokens": 8192
+        },
+        {
+          "id": "miaoda-model-flash",
+          "name": "妙搭 Flash",
+          "api": "openai-completions",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 8192
+        },
+        {
+          "id": "glm-5",
+          "name": "GLM-5",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 30000
+        },
+        {
+          "id": "qwen-3.5",
+          "name": "Qwen 3.5",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 16000
+        },
+        {
+          "id": "minimax-m2.5",
+          "name": "MiniMax M2.5",
+          "api": "openai-completions",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 16000
+        },
+        {
+          "id": "doubao-seed-2.0-pro",
+          "name": "豆包 Seed 2.0 Pro",
+          "api": "openai-completions",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 16000
         }
       ]
     },

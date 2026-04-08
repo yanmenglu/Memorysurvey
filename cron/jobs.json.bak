@@ -8,7 +8,7 @@
       "name": "每日记忆总结",
       "enabled": true,
       "createdAtMs": 1774153243813,
-      "updatedAtMs": 1775139098775,
+      "updatedAtMs": 1775657548747,
       "schedule": {
         "kind": "cron",
         "expr": "0 22 * * *",
@@ -27,11 +27,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1775225465955,
-        "lastRunAtMs": 1775139065958,
+        "nextRunAtMs": 1775743865955,
+        "lastRunAtMs": 1775657465959,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 32817,
+        "lastDurationMs": 82788,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
@@ -44,7 +44,7 @@
       "name": "秘书龙虾-待办提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879173,
-      "updatedAtMs": 1775203549829,
+      "updatedAtMs": 1775644585495,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 9-18 * * 1-5",
@@ -64,15 +64,14 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1775205251703,
-        "lastRunAtMs": 1775203451705,
+        "nextRunAtMs": 1775696651703,
+        "lastRunAtMs": 1775644451706,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 98124,
+        "lastDurationMs": 133789,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 0,
-        "runningAtMs": 1775205251704
+        "consecutiveErrors": 0
       }
     },
     {
@@ -82,7 +81,7 @@
       "name": "秘书龙虾-晚间提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879244,
-      "updatedAtMs": 1775144070255,
+      "updatedAtMs": 1775660699069,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 19-23 * * 1-5",
@@ -102,14 +101,15 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1775214241582,
-        "lastRunAtMs": 1775144041585,
+        "nextRunAtMs": 1775662441582,
+        "lastRunAtMs": 1775660641587,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 28670,
+        "lastDurationMs": 57482,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 0
+        "consecutiveErrors": 0,
+        "runningAtMs": 1775662441583
       }
     }
   ]
