@@ -2,7 +2,7 @@
   "providers": {
     "miaoda": {
       "baseUrl": "https://innerapi.aiforce.cloud/innerapi/api/v1/sgw/model/proxy",
-      "apiKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxNzQ4NjcxNDkwX2FwcF80anI4NmNnc3Zkbjk2X3ByZXZpZXciLCJleHAiOjE3NzU5MDE2NTQsIm5iZiI6MTc3NTY0MjQ1NCwiaWF0IjoxNzc1NjQyNDU0LCJqdGkiOiI1OTIwZDI4ZC1mZDBmLTU4NjItZTAxOS1iOTYwZTIwODg5NmYiLCJ0ZW5hbnRfaWQiOjE3NDg2NzE0OTAsInVzZXJfaWQiOjE4NTk5NjUyMDg1MjMxOTUsImFwcF9pZCI6ImFwcF80anI4NmNnc3Zkbjk2IiwiYXBwX2VudiI6InByZXZpZXciLCJhY2Nlc3Nfa2V5IjoiMTc0ODY3MTQ5MF9hcHBfNGpyODZjZ3N2ZG45Nl9wcmV2aWV3Iiwic2FuZGJveF9pZCI6IjE4NTk5MzQyODIyNTM0NzUifQ.9k1mxmN1lQEQIszcu-ejEN2XE_yHOTcFmQLD_fqvQJk",
+      "apiKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxNzQ4NjcxNDkwX2FwcF80anI4NmNnc3Zkbjk2X3ByZXZpZXciLCJleHAiOjE3NzYwMDYyMjQsIm5iZiI6MTc3NTc0NzAyNCwiaWF0IjoxNzc1NzQ3MDI0LCJqdGkiOiI4ZWEzNzZmZi1jYTljLTFkNzUtZmQ2YS0yZjNmNDdmY2FjMzgiLCJ0ZW5hbnRfaWQiOjE3NDg2NzE0OTAsInVzZXJfaWQiOjE4NTk5NjUyMDg1MjMxOTUsImFwcF9pZCI6ImFwcF80anI4NmNnc3Zkbjk2IiwiYXBwX2VudiI6InByZXZpZXciLCJhY2Nlc3Nfa2V5IjoiMTc0ODY3MTQ5MF9hcHBfNGpyODZjZ3N2ZG45Nl9wcmV2aWV3Iiwic2FuZGJveF9pZCI6IjE4NTk5MzQyODIyNTM0NzUifQ.3k7z74-sCCukuNVa2p3TDjjQPy4C4MIwJjSnz3s7TBM",
       "api": "openai-completions",
       "headers": {
         "x-api-key": "1748671490_app_4jr86cgsvdn96_preview"
@@ -62,7 +62,7 @@
         },
         {
           "id": "glm-5",
-          "name": "GLM-5",
+          "name": "GLM-5.1",
           "api": "openai-completions",
           "reasoning": true,
           "input": [
@@ -78,8 +78,8 @@
           "maxTokens": 30000
         },
         {
-          "id": "qwen-3.5",
-          "name": "Qwen 3.5",
+          "id": "qwen-3.6-plus",
+          "name": "Qwen 3.6",
           "api": "openai-completions",
           "reasoning": true,
           "input": [
@@ -96,8 +96,8 @@
           "maxTokens": 16000
         },
         {
-          "id": "minimax-m2.5",
-          "name": "MiniMax M2.5",
+          "id": "minimax-m2.7",
+          "name": "MiniMax M2.7",
           "api": "openai-completions",
           "reasoning": false,
           "input": [
