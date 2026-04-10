@@ -2,10 +2,10 @@
   "providers": {
     "miaoda": {
       "baseUrl": "https://innerapi.aiforce.cloud/innerapi/api/v1/sgw/model/proxy",
-      "apiKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxNzQ4NjcxNDkwX2FwcF80anI4NmNnc3Zkbjk2X3ByZXZpZXciLCJleHAiOjE3NzYwNDI2MDQsIm5iZiI6MTc3NTc4MzQwNCwiaWF0IjoxNzc1NzgzNDA0LCJqdGkiOiI2ZDcxOWViMi0zMTAzLTc4YTEtY2IzNC03MjAzYTEwMWQ4YTYiLCJ0ZW5hbnRfaWQiOjE3NDg2NzE0OTAsInVzZXJfaWQiOjE4NTk5NjUyMDg1MjMxOTUsImFwcF9pZCI6ImFwcF80anI4NmNnc3Zkbjk2IiwiYXBwX2VudiI6InByZXZpZXciLCJhY2Nlc3Nfa2V5IjoiMTc0ODY3MTQ5MF9hcHBfNGpyODZjZ3N2ZG45Nl9wcmV2aWV3Iiwic2FuZGJveF9pZCI6IjE4NTk5MzQyODIyNTM0NzUifQ.1LQHhxGzUE1QCIxxcaBQnBCgESZL9_8GeoPsVwCgSvQ",
+      "apiKey": "secretref-managed",
       "api": "openai-completions",
       "headers": {
-        "x-api-key": "1748671490_app_4jr86cgsvdn96_preview"
+        "x-api-key": "secretref-managed"
       },
       "models": [
         {
@@ -134,7 +134,7 @@
     },
     "volcengine": {
       "baseUrl": "https://ark.cn-beijing.volces.com/api/coding/v3",
-      "apiKey": "d613e610-6cab-4831-81df-b008e364a99a",
+      "apiKey": "secretref-managed",
       "api": "openai-completions",
       "models": [
         {
@@ -158,7 +158,7 @@
     },
     "zai": {
       "baseUrl": "https://open.bigmodel.cn/api/coding/paas/v4",
-      "apiKey": "e34333e1b9714a7484f17850daf6d2b0.zIOC9jQpOU1G9N6h",
+      "apiKey": "secretref-managed",
       "api": "openai-completions",
       "models": [
         {

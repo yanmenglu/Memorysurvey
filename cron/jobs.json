@@ -8,7 +8,7 @@
       "name": "每日记忆总结",
       "enabled": true,
       "createdAtMs": 1774153243813,
-      "updatedAtMs": 1775743979248,
+      "updatedAtMs": 1775830288064,
       "schedule": {
         "kind": "cron",
         "expr": "0 22 * * *",
@@ -27,14 +27,15 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1775830265955,
-        "lastRunAtMs": 1775743865961,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 113287,
-        "lastDelivered": false,
-        "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 0
+        "nextRunAtMs": 1775916665955,
+        "lastRunAtMs": 1775830265958,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 22106,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 1,
+        "lastError": "⚠️ API rate limit reached. Please try again later."
       }
     },
     {
@@ -44,7 +45,7 @@
       "name": "秘书龙虾-待办提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879173,
-      "updatedAtMs": 1775793905192,
+      "updatedAtMs": 1775817310795,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 9-18 * * 1-5",
@@ -64,11 +65,11 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1775795651703,
-        "lastRunAtMs": 1775793851707,
+        "nextRunAtMs": 1776042251703,
+        "lastRunAtMs": 1775817273530,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 53485,
+        "lastDurationMs": 37265,
         "lastDelivered": false,
         "lastDeliveryStatus": "not-delivered",
         "consecutiveErrors": 0
@@ -81,7 +82,7 @@
       "name": "秘书龙虾-晚间提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879244,
-      "updatedAtMs": 1775748946440,
+      "updatedAtMs": 1775835263534,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 19-23 * * 1-5",
@@ -101,14 +102,15 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1775819041582,
-        "lastRunAtMs": 1775748841584,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 104856,
+        "nextRunAtMs": 1776078241582,
+        "lastRunAtMs": 1775835241587,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 21947,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 0
+        "consecutiveErrors": 2,
+        "lastError": "⚠️ API rate limit reached. Please try again later."
       }
     }
   ]
