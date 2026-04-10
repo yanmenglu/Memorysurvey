@@ -44,7 +44,7 @@
       "name": "秘书龙虾-待办提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879173,
-      "updatedAtMs": 1775730937945,
+      "updatedAtMs": 1775792116607,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 9-18 * * 1-5",
@@ -64,14 +64,15 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1775783051703,
-        "lastRunAtMs": 1775730851715,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 86230,
+        "nextRunAtMs": 1775793851703,
+        "lastRunAtMs": 1775792051706,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 64901,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 0
+        "consecutiveErrors": 2,
+        "runningAtMs": 1775793851706
       }
     },
     {
@@ -81,7 +82,7 @@
       "name": "秘书龙虾-晚间提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879244,
-      "updatedAtMs": 1775747119559,
+      "updatedAtMs": 1775748946440,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 19-23 * * 1-5",
@@ -101,15 +102,14 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1775748841582,
-        "lastRunAtMs": 1775747041586,
-        "lastRunStatus": "error",
-        "lastStatus": "error",
-        "lastDurationMs": 77973,
+        "nextRunAtMs": 1775819041582,
+        "lastRunAtMs": 1775748841584,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 104856,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 2,
-        "runningAtMs": 1775748841583
+        "consecutiveErrors": 0
       }
     }
   ]
