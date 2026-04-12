@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.4.11",
-    "lastTouchedAt": "2026-04-12T17:37:56.252Z"
+    "lastTouchedAt": "2026-04-12T17:40:12.696Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -675,8 +675,8 @@
         "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
         "integrity": "sha512-McNeuPAUDLrMhT3yZuwk9A7pI262r2CK1N1KNQP6VuzymkDUjx2sTcJPCEBB3bFkdXd0yUU983/OhJiaJo+JWg==",
         "shasum": "a3c75886e40b63f39a33a2660932f8afdae6a514",
-        "resolvedAt": "2026-04-12T17:36:49.766Z",
-        "installedAt": "2026-04-12T17:36:50.108Z"
+        "resolvedAt": "2026-04-12T17:39:06.243Z",
+        "installedAt": "2026-04-12T17:39:06.573Z"
       },
       "openclaw-extension-miaoda-coding": {
         "source": "npm",
