@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.4.11",
-    "lastTouchedAt": "2026-04-12T15:38:05.847Z"
+    "lastTouchedVersion": "2026.3.24",
+    "lastTouchedAt": "2026-04-12T15:40:03.464Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -323,8 +323,10 @@
       "feishu_wiki_space_node",
       "feishu_sheet"
     ],
-    "sessions": {
-      "visibility": "all"
+    "web": {
+      "search": {
+        "provider": "miaoda"
+      }
     },
     "media": {
       "image": {
@@ -342,10 +344,8 @@
         ]
       }
     },
-    "web": {
-      "search": {
-        "provider": "miaoda"
-      }
+    "sessions": {
+      "visibility": "all"
     }
   },
   "messages": {
@@ -675,8 +675,8 @@
         "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
         "integrity": "sha512-McNeuPAUDLrMhT3yZuwk9A7pI262r2CK1N1KNQP6VuzymkDUjx2sTcJPCEBB3bFkdXd0yUU983/OhJiaJo+JWg==",
         "shasum": "a3c75886e40b63f39a33a2660932f8afdae6a514",
-        "resolvedAt": "2026-04-12T15:36:45.590Z",
-        "installedAt": "2026-04-12T15:36:45.807Z"
+        "resolvedAt": "2026-04-12T15:39:25.124Z",
+        "installedAt": "2026-04-12T15:39:25.470Z"
       },
       "openclaw-extension-miaoda-coding": {
         "source": "npm",

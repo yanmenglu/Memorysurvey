@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.4.11",
-    "lastTouchedAt": "2026-04-12T15:37:34.540Z"
+    "lastTouchedAt": "2026-04-12T15:38:15.277Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -253,7 +253,7 @@
       },
       "imageModel": "miaoda/miaoda-auto-multimodal",
       "imageGenerationModel": {
-        "primary": "google/gemini-3-pro-image-preview"
+        "primary": "miaoda/miaoda-image-gen"
       },
       "models": {
         "miaoda/miaoda-model-auto": {
@@ -308,7 +308,6 @@
   "tools": {
     "profile": "full",
     "deny": [
-      "web_search",
       "web_fetch",
       "tts",
       "agents_list",
@@ -334,6 +333,18 @@
             "provider": "miaoda"
           }
         ]
+      },
+      "audio": {
+        "models": [
+          {
+            "provider": "miaoda"
+          }
+        ]
+      }
+    },
+    "web": {
+      "search": {
+        "provider": "miaoda"
       }
     }
   },
@@ -657,7 +668,7 @@
       "openclaw-extension-miaoda": {
         "source": "npm",
         "spec": "@lark-apaas/openclaw-extension-miaoda",
-        "installPath": "/home/gem/workspace/agent/extensions/openclaw-extension-miaoda",
+        "installPath": "./extensions/openclaw-extension-miaoda",
         "version": "1.0.9",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
         "resolvedVersion": "1.0.9",
