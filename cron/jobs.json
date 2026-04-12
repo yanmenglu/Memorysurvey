@@ -8,7 +8,7 @@
       "name": "每日记忆总结",
       "enabled": true,
       "createdAtMs": 1774153243813,
-      "updatedAtMs": 1775830288064,
+      "updatedAtMs": 1775916905702,
       "schedule": {
         "kind": "cron",
         "expr": "0 22 * * *",
@@ -27,15 +27,15 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1775916665955,
-        "lastRunAtMs": 1775830265958,
-        "lastRunStatus": "error",
-        "lastStatus": "error",
-        "lastDurationMs": 22106,
+        "nextRunAtMs": 1776003065955,
+        "lastRunAtMs": 1775916665966,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 239736,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 1,
-        "lastError": "⚠️ API rate limit reached. Please try again later."
+        "consecutiveErrors": 0,
+        "runningAtMs": 1776003934456
       }
     },
     {

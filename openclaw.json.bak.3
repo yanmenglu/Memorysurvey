@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.3.24",
-    "lastTouchedAt": "2026-04-08T17:58:44.122Z"
+    "lastTouchedAt": "2026-04-10T17:20:35.391Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -174,7 +174,7 @@
           },
           {
             "id": "glm-5",
-            "name": "GLM-5",
+            "name": "GLM-5.1",
             "api": "openai-completions",
             "reasoning": true,
             "input": [
@@ -190,8 +190,8 @@
             "maxTokens": 30000
           },
           {
-            "id": "qwen-3.5",
-            "name": "Qwen 3.5",
+            "id": "qwen-3.6-plus",
+            "name": "Qwen 3.6",
             "api": "openai-completions",
             "reasoning": true,
             "input": [
@@ -208,8 +208,8 @@
             "maxTokens": 16000
           },
           {
-            "id": "minimax-m2.5",
-            "name": "MiniMax M2.5",
+            "id": "minimax-m2.7",
+            "name": "MiniMax M2.7",
             "api": "openai-completions",
             "reasoning": false,
             "input": [
@@ -266,13 +266,13 @@
           "alias": "Miaoda Flash"
         },
         "miaoda/glm-5": {
-          "alias": "GLM-5"
+          "alias": "GLM-5.1"
         },
-        "miaoda/qwen-3.5": {
-          "alias": "Qwen 3.5"
+        "miaoda/qwen-3.6-plus": {
+          "alias": "Qwen 3.6"
         },
-        "miaoda/minimax-m2.5": {
-          "alias": "MiniMax M2.5"
+        "miaoda/minimax-m2.7": {
+          "alias": "MiniMax M2.7"
         }
       },
       "workspace": "/home/gem/workspace/agent/workspace",
@@ -603,7 +603,8 @@
   "plugins": {
     "allow": [
       "openclaw-lark",
-      "openclaw-extension-miaoda"
+      "openclaw-extension-miaoda",
+      "openclaw-extension-miaoda-coding"
     ],
     "entries": {
       "feishu": {
@@ -622,6 +623,9 @@
             ]
           }
         }
+      },
+      "openclaw-extension-miaoda-coding": {
+        "enabled": true
       }
     },
     "installs": {
@@ -642,14 +646,27 @@
         "source": "npm",
         "spec": "@lark-apaas/openclaw-extension-miaoda",
         "installPath": "/home/gem/workspace/agent/extensions/openclaw-extension-miaoda",
-        "version": "1.0.7",
+        "version": "1.0.8",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
-        "resolvedVersion": "1.0.7",
-        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.7",
-        "integrity": "sha512-2aYcLVG4XXBZ/u6RWWJtrLPxoecAJ+B2NuK+vHDDXDofkbqit1kykIWUGPGKKBdoV0HUkRY3AA47UHTSYxQGJA==",
-        "shasum": "0eb1048fd67501832163e4f85b57b445440c218c",
-        "resolvedAt": "2026-04-08T17:58:32.959Z",
-        "installedAt": "2026-04-08T17:58:33.171Z"
+        "resolvedVersion": "1.0.8",
+        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.8",
+        "integrity": "sha512-qPslCVQrDgROr7g4WimrEdKaG7fmPuz8ak4aUwvvGazd6zL+x5NoKeYgy9KIg+asbnW8dXE/BSSuqg0ZiSugVQ==",
+        "shasum": "5bf0b6ef7240972acd734a1274b33760de02ec60",
+        "resolvedAt": "2026-04-10T17:20:29.300Z",
+        "installedAt": "2026-04-10T17:20:29.509Z"
+      },
+      "openclaw-extension-miaoda-coding": {
+        "source": "npm",
+        "spec": "@lark-apaas/openclaw-extension-miaoda-coding",
+        "installPath": "/home/gem/workspace/agent/extensions/openclaw-extension-miaoda-coding",
+        "version": "1.0.8",
+        "resolvedName": "@lark-apaas/openclaw-extension-miaoda-coding",
+        "resolvedVersion": "1.0.8",
+        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda-coding@1.0.8",
+        "integrity": "sha512-uxlLtgH2CTwz56UTaZD+n/x1p2a3Q01o3Og7oLUJCm6izWHXFEI1SQhNnCPggrfSam49KFir8xB64tY4T9dt2Q==",
+        "shasum": "058eadf5bc71ae87f79b5096b9d96f4afb89a9db",
+        "resolvedAt": "2026-04-10T04:21:46.206Z",
+        "installedAt": "2026-04-10T04:21:46.423Z"
       }
     }
   }

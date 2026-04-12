@@ -35,7 +35,7 @@
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 1,
-        "lastError": "⚠️ API rate limit reached. Please try again later."
+        "runningAtMs": 1775916665965
       }
     },
     {
@@ -82,7 +82,7 @@
       "name": "秘书龙虾-晚间提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879244,
-      "updatedAtMs": 1775833484553,
+      "updatedAtMs": 1775835263534,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 19-23 * * 1-5",
@@ -102,15 +102,15 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1775835241582,
-        "lastRunAtMs": 1775833441586,
+        "nextRunAtMs": 1776078241582,
+        "lastRunAtMs": 1775835241587,
         "lastRunStatus": "error",
         "lastStatus": "error",
-        "lastDurationMs": 42967,
+        "lastDurationMs": 21947,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 1,
-        "runningAtMs": 1775835241586
+        "consecutiveErrors": 2,
+        "lastError": "⚠️ API rate limit reached. Please try again later."
       }
     }
   ]
