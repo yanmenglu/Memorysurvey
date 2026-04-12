@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.3.8",
-    "lastTouchedAt": "2026-04-10T17:20:48.788Z"
+    "lastTouchedVersion": "2026.4.11",
+    "lastTouchedAt": "2026-04-12T12:25:40.058Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -299,6 +299,9 @@
       "maxConcurrent": 4,
       "subagents": {
         "maxConcurrent": 8
+      },
+      "imageGenerationModel": {
+        "primary": "google/gemini-3-pro-image-preview"
       }
     }
   },
@@ -341,6 +344,8 @@
     "feishu": {
       "enabled": true,
       "requireMention": true,
+      "groupPolicy": "open",
+      "dmPolicy": "allowlist",
       "allowFrom": [
         "ou_0ab8ee0d3dc3765fcfb148c73c5b531e"
       ],
@@ -437,9 +442,6 @@
         "enabled": false
       },
       "model-usage": {
-        "enabled": false
-      },
-      "nano-banana-pro": {
         "enabled": false
       },
       "notion": {
@@ -596,7 +598,10 @@
     "allow": [
       "openclaw-lark",
       "openclaw-extension-miaoda",
-      "openclaw-extension-miaoda-coding"
+      "openclaw-extension-miaoda-coding",
+      "zai",
+      "browser",
+      "memory-core"
     ],
     "entries": {
       "feishu": {
@@ -618,6 +623,12 @@
       },
       "openclaw-extension-miaoda-coding": {
         "enabled": true
+      },
+      "zai": {
+        "enabled": true
+      },
+      "browser": {
+        "enabled": true
       }
     },
     "installs": {
@@ -637,7 +648,7 @@
       "openclaw-extension-miaoda": {
         "source": "npm",
         "spec": "@lark-apaas/openclaw-extension-miaoda",
-        "installPath": "./extensions/openclaw-extension-miaoda",
+        "installPath": "/home/gem/workspace/agent/extensions/openclaw-extension-miaoda",
         "version": "1.0.8",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
         "resolvedVersion": "1.0.8",
