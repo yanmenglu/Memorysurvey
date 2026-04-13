@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.4.11",
-    "lastTouchedAt": "2026-04-12T23:58:41.362Z"
+    "lastTouchedVersion": "2026.3.24",
+    "lastTouchedAt": "2026-04-13T15:28:03.728Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -616,12 +616,13 @@
   },
   "plugins": {
     "allow": [
-      "openclaw-lark",
+      "browser",
+      "memory-core",
       "openclaw-extension-miaoda",
       "openclaw-extension-miaoda-coding",
-      "zai",
-      "browser",
-      "memory-core"
+      "openclaw-lark",
+      "openclaw-mem0-plugin",
+      "zai"
     ],
     "entries": {
       "feishu": {
@@ -649,6 +650,9 @@
       },
       "browser": {
         "enabled": true
+      },
+      "openclaw-mem0-plugin": {
+        "enabled": false
       }
     },
     "installs": {
@@ -682,14 +686,27 @@
         "source": "npm",
         "spec": "@lark-apaas/openclaw-extension-miaoda-coding",
         "installPath": "/home/gem/workspace/agent/extensions/openclaw-extension-miaoda-coding",
-        "version": "1.0.9",
+        "version": "1.0.11",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda-coding",
-        "resolvedVersion": "1.0.9",
-        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda-coding@1.0.9",
-        "integrity": "sha512-Cmc9EKuFBZDGo+ZuMcRa9wpWHS1VsqKQmqplreNfJ3VJ132OyD9jmF60HMoYuRm86SA8xRToyGBWzCHFeWJgrA==",
-        "shasum": "ea450f7ef4c099ab836b9d2bb56e8dd15ee97449",
-        "resolvedAt": "2026-04-12T23:52:48.472Z",
-        "installedAt": "2026-04-12T23:52:48.794Z"
+        "resolvedVersion": "1.0.11",
+        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda-coding@1.0.11",
+        "integrity": "sha512-B2i3n367cR37UVJrDCTZSBljxUYzDZ4gWf3dw79XBdaZcq0G88XnkgyFmJoZijQd/HQP13xNBlfcLk4Lz2c6Bg==",
+        "shasum": "a6bf5efcec70bbd139ee7a75ea183e4f9751fd39",
+        "resolvedAt": "2026-04-13T15:27:52.710Z",
+        "installedAt": "2026-04-13T15:27:53.102Z"
+      },
+      "openclaw-mem0-plugin": {
+        "source": "npm",
+        "spec": "@shareclz/openclaw-mem0-plugin",
+        "installPath": "/home/gem/workspace/agent/extensions/openclaw-mem0-plugin",
+        "version": "1.1.2",
+        "resolvedName": "@shareclz/openclaw-mem0-plugin",
+        "resolvedVersion": "1.1.2",
+        "resolvedSpec": "@shareclz/openclaw-mem0-plugin@1.1.2",
+        "integrity": "sha512-j6m8oN6ykVc3a1/Bw0o7LmXmNApiGk6wxafrT0zW9m4UiqZe8LM4Y2LzvGEAnKwFdkUIkaSzpl/8Qp7MPy/zcQ==",
+        "shasum": "b1bdaa44917ce9535ba1acddb145ea0ed5d26bae",
+        "resolvedAt": "2026-04-13T15:26:55.420Z",
+        "installedAt": "2026-04-13T15:27:05.799Z"
       }
     }
   }
