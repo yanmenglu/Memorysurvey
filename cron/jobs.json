@@ -35,7 +35,7 @@
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
-        "runningAtMs": 1776038193894
+        "runningAtMs": 1776093954598
       }
     },
     {
@@ -72,7 +72,8 @@
         "lastDurationMs": 37265,
         "lastDelivered": false,
         "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 0
+        "consecutiveErrors": 0,
+        "runningAtMs": 1776093954598
       }
     },
     {
@@ -110,7 +111,7 @@
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 2,
-        "lastError": "⚠️ API rate limit reached. Please try again later."
+        "runningAtMs": 1776093954598
       }
     }
   ]
