@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.3.24",
-    "lastTouchedAt": "2026-04-13T15:28:03.728Z"
+    "lastTouchedAt": "2026-04-13T16:18:30.111Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-05T11:15:21.053Z",
@@ -672,15 +672,15 @@
       "openclaw-extension-miaoda": {
         "source": "npm",
         "spec": "@lark-apaas/openclaw-extension-miaoda",
-        "installPath": "./extensions/openclaw-extension-miaoda",
+        "installPath": "/home/gem/workspace/agent/extensions/openclaw-extension-miaoda",
         "version": "1.0.9",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
         "resolvedVersion": "1.0.9",
         "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
         "integrity": "sha512-McNeuPAUDLrMhT3yZuwk9A7pI262r2CK1N1KNQP6VuzymkDUjx2sTcJPCEBB3bFkdXd0yUU983/OhJiaJo+JWg==",
         "shasum": "a3c75886e40b63f39a33a2660932f8afdae6a514",
-        "resolvedAt": "2026-04-12T23:57:33.552Z",
-        "installedAt": "2026-04-12T23:57:33.905Z"
+        "resolvedAt": "2026-04-13T16:17:52.284Z",
+        "installedAt": "2026-04-13T16:17:52.635Z"
       },
       "openclaw-extension-miaoda-coding": {
         "source": "npm",
@@ -692,8 +692,8 @@
         "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda-coding@1.0.11",
         "integrity": "sha512-B2i3n367cR37UVJrDCTZSBljxUYzDZ4gWf3dw79XBdaZcq0G88XnkgyFmJoZijQd/HQP13xNBlfcLk4Lz2c6Bg==",
         "shasum": "a6bf5efcec70bbd139ee7a75ea183e4f9751fd39",
-        "resolvedAt": "2026-04-13T15:27:52.710Z",
-        "installedAt": "2026-04-13T15:27:53.102Z"
+        "resolvedAt": "2026-04-13T16:17:02.634Z",
+        "installedAt": "2026-04-13T16:17:03.028Z"
       },
       "openclaw-mem0-plugin": {
         "source": "npm",
