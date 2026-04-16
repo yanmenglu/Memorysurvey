@@ -8,7 +8,7 @@
       "name": "每日记忆总结",
       "enabled": true,
       "createdAtMs": 1774153243813,
-      "updatedAtMs": 1776338901740,
+      "updatedAtMs": 1776348690954,
       "schedule": {
         "kind": "cron",
         "expr": "0 22 * * *",
@@ -27,14 +27,16 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1776348665955,
-        "lastRunAtMs": 1776338622569,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 279171,
-        "lastDelivered": false,
-        "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 0
+        "nextRunAtMs": 1776435065955,
+        "lastRunAtMs": 1776348665958,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 24996,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 1,
+        "lastError": "HTTP 500 500: 404 NOT_FOUND",
+        "lastErrorReason": "timeout"
       }
     },
     {
@@ -81,7 +83,7 @@
       "name": "秘书龙虾-晚间提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879244,
-      "updatedAtMs": 1776341395571,
+      "updatedAtMs": 1776353725992,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 19-23 * * 1-5",
@@ -101,14 +103,14 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1776342841582,
-        "lastRunAtMs": 1776341289939,
-        "lastRunStatus": "error",
-        "lastStatus": "error",
-        "lastDurationMs": 105632,
-        "lastDeliveryStatus": "unknown",
-        "consecutiveErrors": 1,
-        "lastError": "AxiosError: Request failed with status code 400"
+        "nextRunAtMs": 1776423841582,
+        "lastRunAtMs": 1776353641584,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 84408,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0,
+        "lastDelivered": true
       }
     }
   ]

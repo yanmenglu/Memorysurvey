@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.4.9",
-    "lastTouchedAt": "2026-04-16T11:57:30.267Z"
+    "lastTouchedAt": "2026-04-16T12:14:39.708Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-30T14:54:56.160Z",
@@ -28,11 +28,6 @@
   },
   "secrets": {
     "providers": {
-      "miaoda-provider": {
-        "source": "file",
-        "path": "/home/gem/workspace/.force/openclaw/miaoda-provider-key",
-        "mode": "singleValue"
-      },
       "miaoda-secret-provider": {
         "source": "file",
         "path": "/home/gem/workspace/.force/openclaw/miaoda-openclaw-secrets.json",
@@ -40,7 +35,8 @@
       },
       "zai-secret": {
         "source": "file",
-        "path": "/home/gem/workspace/agent/.secrets/zai-api-key"
+        "path": "/home/gem/workspace/agent/.secrets/zai-api-key",
+        "mode": "singleValue"
       }
     }
   },
@@ -185,13 +181,27 @@
             "api": "openai-completions"
           }
         ]
+      },
+      "zai": {
+        "baseUrl": "https://open.bigmodel.cn/api/cogscript/v1",
+        "apiKey": {
+          "source": "file",
+          "provider": "zai-secret",
+          "id": "value"
+        },
+        "models": [
+          {
+            "id": "glm-5",
+            "name": "GLM-5"
+          }
+        ]
       }
     }
   },
   "agents": {
     "defaults": {
       "model": {
-        "primary": "miaoda/miaoda-model-auto"
+        "primary": "zai/glm-5"
       },
       "imageModel": "miaoda/miaoda-auto-multimodal",
       "imageGenerationModel": {
@@ -207,8 +217,11 @@
         "miaoda/miaoda-model-flash": {
           "alias": "Miaoda Flash"
         },
+        "zai/glm-5": {
+          "alias": "GLM-5"
+        },
         "miaoda/glm-5": {
-          "alias": "GLM-5.1"
+          "alias": "GLM-5 (妙搭)"
         },
         "miaoda/qwen-3.6-plus": {
           "alias": "Qwen 3.6"
@@ -343,7 +356,7 @@
   "channels": {
     "feishu": {
       "enabled": true,
-      "appId": "cli_a96a01e2eb791bdf",
+      "appId": "cli_a9308d9530b95bd8",
       "appSecret": {
         "source": "file",
         "provider": "miaoda-secret-provider",
@@ -540,7 +553,8 @@
       "openclaw-extension-miaoda",
       "openclaw-extension-miaoda-coding",
       "browser",
-      "openclaw-lark"
+      "openclaw-lark",
+      "zai"
     ],
     "entries": {
       "feishu": {
@@ -564,6 +578,9 @@
         "enabled": true
       },
       "openclaw-lark": {
+        "enabled": true
+      },
+      "zai": {
         "enabled": true
       }
     },
