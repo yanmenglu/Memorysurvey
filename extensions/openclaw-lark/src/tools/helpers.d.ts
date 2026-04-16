@@ -6,11 +6,10 @@
  *
  * 提供所有工具通用的模式，减少重复代码。
  */
-import type { OpenClawPluginApi } from 'openclaw/plugin-sdk';
-import type { ClawdbotConfig } from 'openclaw/plugin-sdk';
+import type { ClawdbotConfig, OpenClawPluginApi } from 'openclaw/plugin-sdk';
 import type { Client as LarkSdkClient } from '@larksuiteoapi/node-sdk';
 import type { LarkAccount } from '../core/types';
-import { ToolClient } from '../core/tool-client';
+import type { ToolClient } from '../core/tool-client';
 /**
  * 工具返回值的标准格式
  */
@@ -26,6 +25,15 @@ export interface ToolResult {
  */
 export type ClientGetter = () => LarkSdkClient;
 /**
+ * 工具日志记录器接口
+ */
+export interface ToolLogger {
+    info: (msg: string) => void;
+    warn: (msg: string) => void;
+    error: (msg: string) => void;
+    debug: (msg: string) => void;
+}
+/**
  * 工具上下文对象，包含所有常用的辅助工具
  */
 export interface ToolContext {
@@ -34,8 +42,9 @@ export interface ToolContext {
     /** 获取当前请求对应的 {@link ToolClient} 实例 */
     toolClient: () => ToolClient;
     /** 工具日志记录器 */
-    log: ReturnType<typeof createToolLogger>;
+    log: ToolLogger;
 }
+export { getResolvedConfig } from '../core/lark-client';
 /**
  * 获取飞书客户端的标准模式
  *
@@ -116,6 +125,47 @@ export declare function createToolContext(api: OpenClawPluginApi, toolName: stri
     accountIndex?: number;
 }): ToolContext;
 /**
+ * 检查工具是否应该被注册（根据 channels.feishu.tools.deny 配置）。
+ *
+ * 在工具注册函数开头调用此函数，如果返回 `false` 则应该直接 return。
+ *
+ * @param api - OpenClaw Plugin API
+ * @param toolName - 工具名称
+ * @returns `true` 如果应该继续注册，`false` 如果应该跳过
+ *
+ * @example
+ * ```typescript
+ * export function registerMyTool(api: OpenClawPluginApi) {
+ *   if (!checkToolRegistration(api, 'feishu_my_tool')) {
+ *     return;
+ *   }
+ *
+ *   const { toolClient, log } = createToolContext(api, 'feishu_my_tool');
+ *   api.registerTool({ ... });
+ * }
+ * ```
+ */
+export declare function checkToolRegistration(api: OpenClawPluginApi, toolName: string): boolean;
+/**
+ * 包装的工具注册函数，自动检查 channels.feishu.tools.deny 配置。
+ *
+ * 用法：将 `api.registerTool(...)` 替换为 `registerTool(api, ...)`。
+ *
+ * @param api - OpenClaw Plugin API
+ * @param tool - 工具配置对象或工具工厂函数
+ * @param opts - 可选的工具注册选项
+ *
+ * @example
+ * ```typescript
+ * // 旧代码：
+ * api.registerTool({ name: 'feishu_my_tool', ... });
+ *
+ * // 新代码：
+ * registerTool(api, { name: 'feishu_my_tool', ... });
+ * ```
+ */
+export declare function registerTool(api: OpenClawPluginApi, tool: Parameters<OpenClawPluginApi['registerTool']>[0], opts?: Parameters<OpenClawPluginApi['registerTool']>[1]): boolean;
+/**
  * 格式化工具返回值为 OpenClaw 期望的格式
  *
  * @param data - 要返回的数据（会被序列化为 JSON）
@@ -172,12 +222,7 @@ export declare function formatToolError(error: unknown, context?: Record<string,
  * }
  * ```
  */
-export declare function createToolLogger(api: OpenClawPluginApi, toolName: string): {
-    info: (msg: string) => void;
-    warn: (msg: string) => void;
-    error: (msg: string) => void;
-    debug: (msg: string) => void;
-};
+export declare function createToolLogger(api: OpenClawPluginApi, toolName: string): ToolLogger;
 /**
  * 校验必填参数
  *

@@ -11,7 +11,6 @@
         {
           "id": "miaoda-model-auto",
           "name": "妙搭",
-          "api": "openai-completions",
           "reasoning": false,
           "input": [
             "text"
@@ -23,12 +22,12 @@
             "cacheWrite": 0
           },
           "contextWindow": 200000,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "openai-completions"
         },
         {
           "id": "miaoda-auto-multimodal",
           "name": "妙搭多模态",
-          "api": "openai-completions",
           "reasoning": false,
           "input": [
             "text",
@@ -41,12 +40,12 @@
             "cacheWrite": 0
           },
           "contextWindow": 200000,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "openai-completions"
         },
         {
           "id": "miaoda-model-flash",
           "name": "妙搭 Flash",
-          "api": "openai-completions",
           "reasoning": false,
           "input": [
             "text"
@@ -58,77 +57,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 200000,
-          "maxTokens": 8192
-        },
-        {
-          "id": "glm-5",
-          "name": "GLM-5.1",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 30000
-        },
-        {
-          "id": "qwen-3.6-plus",
-          "name": "Qwen 3.6",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 16000
-        },
-        {
-          "id": "minimax-m2.7",
-          "name": "MiniMax M2.7",
-          "api": "openai-completions",
-          "reasoning": false,
-          "input": [
-            "text"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 16000
-        },
-        {
-          "id": "doubao-seed-2.0-pro",
-          "name": "豆包 Seed 2.0 Pro",
-          "api": "openai-completions",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 200000,
-          "maxTokens": 16000
+          "maxTokens": 8192,
+          "api": "openai-completions"
         }
       ]
     },

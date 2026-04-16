@@ -8,10 +8,12 @@
  */
 import type { ClawdbotConfig } from 'openclaw/plugin-sdk';
 import type { Client as LarkClient } from '@larksuiteoapi/node-sdk';
-export { formatToolResult, formatToolError, createToolLogger, createClientGetter, createToolContext, getFirstAccount, validateRequiredParams, validateEnum, } from '../helpers';
+export { formatToolResult, formatToolError, createToolLogger, createClientGetter, createToolContext, getFirstAccount, validateRequiredParams, validateEnum, checkToolRegistration, registerTool, } from '../helpers';
 export type { ToolResult, ClientGetter, ToolContext } from '../helpers';
 export { ToolClient, createToolClient, NeedAuthorizationError, AppScopeMissingError, UserAuthRequiredError, UserScopeInsufficientError, } from '../../core/tool-client';
 export type { ApiFn, InvokeFn, InvokeOptions, InvokeByPathOptions, AuthHint, TryInvokeResult, } from '../../core/tool-client';
+import type { SchemaOptions, TUnsafe } from '@sinclair/typebox';
+import type { ToolResult } from '../helpers';
 /**
  * 从配置直接创建飞书客户端（OAPI 工具常用模式）
  *
@@ -50,7 +52,7 @@ export declare function createFeishuClientFromConfig(config: ClawdbotConfig): La
  * return json({ error: "Invalid parameter" });
  * ```
  */
-export declare function json(data: unknown): any;
+export declare function json(data: unknown): ToolResult;
 /**
  * 解析时间字符串为 Unix 时间戳（秒）
  *
@@ -171,3 +173,11 @@ export { assertLarkOk, formatLarkError } from '../../core/api-error';
  */
 export declare function isInvokeError(err: unknown): boolean;
 export { handleInvokeErrorWithAutoAuth } from '../auto-auth';
+/**
+ * 创建 LLM 友好的字符串枚举 schema。
+ *
+ * 与 `Type.Union([Type.Literal('a'), Type.Literal('b')])` 不同，
+ * 本函数生成 `{ type: 'string', enum: ['a', 'b'] }` 格式，
+ * 兼容性更好。
+ */
+export declare function StringEnum<T extends string>(values: T[], options?: SchemaOptions): TUnsafe<T>;
