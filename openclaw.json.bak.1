@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.4.9",
-    "lastTouchedAt": "2026-04-11T09:30:21.703Z"
+    "lastTouchedAt": "2026-04-16T11:57:30.267Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-30T14:54:56.160Z",
@@ -37,6 +37,10 @@
         "source": "file",
         "path": "/home/gem/workspace/.force/openclaw/miaoda-openclaw-secrets.json",
         "mode": "json"
+      },
+      "zai-secret": {
+        "source": "file",
+        "path": "/home/gem/workspace/agent/.secrets/zai-api-key"
       }
     }
   },
@@ -72,7 +76,8 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 8192
+            "maxTokens": 8192,
+            "api": "openai-completions"
           },
           {
             "id": "miaoda-auto-multimodal",
@@ -89,7 +94,8 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 8192
+            "maxTokens": 8192,
+            "api": "openai-completions"
           },
           {
             "id": "miaoda-model-flash",
@@ -105,7 +111,78 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 8192
+            "maxTokens": 8192,
+            "api": "openai-completions"
+          },
+          {
+            "id": "glm-5",
+            "name": "GLM-5.1",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 30000,
+            "api": "openai-completions"
+          },
+          {
+            "id": "qwen-3.6-plus",
+            "name": "Qwen 3.6",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 16000,
+            "api": "openai-completions"
+          },
+          {
+            "id": "minimax-m2.7",
+            "name": "MiniMax M2.7",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 16000,
+            "api": "openai-completions"
+          },
+          {
+            "id": "doubao-seed-2.0-pro",
+            "name": "豆包 Seed 2.0 Pro",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 16000,
+            "api": "openai-completions"
           }
         ]
       }
@@ -129,6 +206,18 @@
         },
         "miaoda/miaoda-model-flash": {
           "alias": "Miaoda Flash"
+        },
+        "miaoda/glm-5": {
+          "alias": "GLM-5.1"
+        },
+        "miaoda/qwen-3.6-plus": {
+          "alias": "Qwen 3.6"
+        },
+        "miaoda/minimax-m2.7": {
+          "alias": "MiniMax M2.7"
+        },
+        "miaoda/doubao-seed-2.0-pro": {
+          "alias": "豆包 Seed 2.0 Pro"
         }
       },
       "workspace": "/home/gem/workspace/agent/workspace",
@@ -254,13 +343,33 @@
   "channels": {
     "feishu": {
       "enabled": true,
-      "appId": "cli_a9308d9530b95bd8",
+      "appId": "cli_a96a01e2eb791bdf",
       "appSecret": {
         "source": "file",
         "provider": "miaoda-secret-provider",
         "id": "/channels_feishu_app_secret"
       },
-      "domain": "feishu"
+      "domain": "feishu",
+      "requireMention": true,
+      "dmPolicy": "allowlist",
+      "allowFrom": [
+        "ou_0ab8ee0d3dc3765fcfb148c73c5b531e"
+      ],
+      "groupPolicy": "allowlist",
+      "groupAllowFrom": [
+        "ou_0ab8ee0d3dc3765fcfb148c73c5b531e"
+      ],
+      "groups": {
+        "*": {
+          "enabled": true
+        }
+      },
+      "streaming": true,
+      "threadSession": true,
+      "footer": {
+        "elapsed": false,
+        "status": false
+      }
     }
   },
   "discovery": {
@@ -430,7 +539,8 @@
     "allow": [
       "openclaw-extension-miaoda",
       "openclaw-extension-miaoda-coding",
-      "browser"
+      "browser",
+      "openclaw-lark"
     ],
     "entries": {
       "feishu": {
@@ -452,34 +562,24 @@
       },
       "browser": {
         "enabled": true
+      },
+      "openclaw-lark": {
+        "enabled": true
       }
     },
     "installs": {
-      "openclaw-lark": {
-        "source": "npm",
-        "spec": "@lark-apaas/openclaw-lark",
-        "installPath": "./extensions/openclaw-lark",
-        "version": "2026.4.3",
-        "resolvedName": "@lark-apaas/openclaw-lark",
-        "resolvedVersion": "2026.4.3",
-        "resolvedSpec": "@lark-apaas/openclaw-lark@2026.4.3",
-        "integrity": "sha512-1eJ2WCvAYsnM9TPwPbEoD3nJtqNSOP2zOBV/3Vb9YQRg1kJJspEly5yCjiZt1wew4UhyN8Tcrp/XV78Qn747GA==",
-        "shasum": "e8d8cf05f8cb96cf5de4bca097c527eb9116e655",
-        "resolvedAt": "2026-04-03T06:27:44.706Z",
-        "installedAt": "2026-04-03T06:28:10.547Z"
-      },
       "openclaw-extension-miaoda": {
         "source": "npm",
+        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
         "installPath": "./extensions/openclaw-extension-miaoda",
         "version": "1.0.9",
-        "installedAt": "2026-04-11T09:27:06.639Z",
-        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
-        "resolvedVersion": "1.0.9",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
+        "resolvedVersion": "1.0.9",
         "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
-        "resolvedAt": "2026-04-11T09:27:06.639Z",
         "integrity": "sha512-McNeuPAUDLrMhT3yZuwk9A7pI262r2CK1N1KNQP6VuzymkDUjx2sTcJPCEBB3bFkdXd0yUU983/OhJiaJo+JWg==",
-        "shasum": "a3c75886e40b63f39a33a2660932f8afdae6a514"
+        "shasum": "a3c75886e40b63f39a33a2660932f8afdae6a514",
+        "resolvedAt": "2026-04-11T09:27:06.639Z",
+        "installedAt": "2026-04-11T09:27:06.639Z"
       },
       "openclaw-extension-miaoda-coding": {
         "source": "npm",
@@ -493,6 +593,13 @@
         "shasum": "058eadf5bc71ae87f79b5096b9d96f4afb89a9db",
         "resolvedAt": "2026-04-09T11:33:36.208Z",
         "installedAt": "2026-04-09T11:33:37.171Z"
+      },
+      "openclaw-lark": {
+        "source": "archive",
+        "sourcePath": "/tmp/openclaw-lark-9q5bWv/larksuite-openclaw-lark-2026.3.26.tgz",
+        "installPath": "/home/gem/workspace/agent/extensions/openclaw-lark",
+        "version": "2026.3.26",
+        "installedAt": "2026-04-16T11:17:24.612Z"
       }
     }
   }

@@ -1,0 +1,16 @@
+{
+  "id": "03b236e8-4db7-4643-8a75-f8e3b4d32417",
+  "enqueuedAt": 1776341395596,
+  "channel": "feishu",
+  "to": "oc_09572393533c380c87a5b9e638cd4a96",
+  "accountId": "default",
+  "payloads": [
+    {
+      "text": "⚠️ Cron job \"秘书龙虾-晚间提醒-每半小时\" failed: AxiosError: Request failed with status code 400"
+    }
+  ],
+  "bestEffort": false,
+  "retryCount": 1,
+  "lastAttemptAt": 1776341396095,
+  "lastError": "Request failed with status code 400"
+}

@@ -8,7 +8,7 @@
       "name": "每日记忆总结",
       "enabled": true,
       "createdAtMs": 1774153243813,
-      "updatedAtMs": 1775916905702,
+      "updatedAtMs": 1776338901740,
       "schedule": {
         "kind": "cron",
         "expr": "0 22 * * *",
@@ -27,15 +27,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1776003065955,
-        "lastRunAtMs": 1775916665966,
+        "nextRunAtMs": 1776348665955,
+        "lastRunAtMs": 1776338622569,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 239736,
-        "lastDelivered": true,
-        "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 0,
-        "runningAtMs": 1776338622479
+        "lastDurationMs": 279171,
+        "lastDelivered": false,
+        "lastDeliveryStatus": "not-delivered",
+        "consecutiveErrors": 0
       }
     },
     {
@@ -45,7 +44,7 @@
       "name": "秘书龙虾-待办提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879173,
-      "updatedAtMs": 1775817310795,
+      "updatedAtMs": 1776338961279,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 9-18 * * 1-5",
@@ -65,15 +64,14 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1776042251703,
-        "lastRunAtMs": 1775817273530,
+        "nextRunAtMs": 1776387851703,
+        "lastRunAtMs": 1776338901740,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 37265,
+        "lastDurationMs": 59539,
         "lastDelivered": false,
         "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 0,
-        "runningAtMs": 1776338622479
+        "consecutiveErrors": 0
       }
     },
     {
@@ -83,7 +81,7 @@
       "name": "秘书龙虾-晚间提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879244,
-      "updatedAtMs": 1775835263534,
+      "updatedAtMs": 1776341395571,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 19-23 * * 1-5",
@@ -103,15 +101,14 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1776078241582,
-        "lastRunAtMs": 1775835241587,
+        "nextRunAtMs": 1776342841582,
+        "lastRunAtMs": 1776341289939,
         "lastRunStatus": "error",
         "lastStatus": "error",
-        "lastDurationMs": 21947,
-        "lastDelivered": true,
-        "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 2,
-        "runningAtMs": 1776338622479
+        "lastDurationMs": 105632,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1,
+        "lastError": "AxiosError: Request failed with status code 400"
       }
     }
   ]
