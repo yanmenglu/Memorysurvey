@@ -8,7 +8,7 @@
       "name": "每日记忆总结",
       "enabled": true,
       "createdAtMs": 1774153243813,
-      "updatedAtMs": 1776780766156,
+      "updatedAtMs": 1776867194366,
       "schedule": {
         "kind": "cron",
         "expr": "0 22 * * *",
@@ -27,11 +27,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1776867065955,
-        "lastRunAtMs": 1776780665957,
+        "nextRunAtMs": 1776953465955,
+        "lastRunAtMs": 1776867065956,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 100199,
+        "lastDurationMs": 128410,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
@@ -81,7 +81,7 @@
       "name": "秘书龙虾-晚间提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879244,
-      "updatedAtMs": 1776864938357,
+      "updatedAtMs": 1776872109744,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 19-23 * * 1-5",
@@ -101,14 +101,52 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1776866641582,
-        "lastRunAtMs": 1776864843586,
+        "nextRunAtMs": 1776942241582,
+        "lastRunAtMs": 1776872041583,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 94771,
+        "lastDurationMs": 68161,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true
+      }
+    },
+    {
+      "id": "53c5b2ba-ebd6-4c84-a0f8-e53e170629c3",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:group:oc_cc5e3af1486065deb00c744001ac0116",
+      "name": "SK海力士每日分析提醒",
+      "description": "每个工作日早上10点(北京时间)抓取SK海力士最新数据分析并提醒用户",
+      "enabled": true,
+      "createdAtMs": 1776878958438,
+      "updatedAtMs": 1776881116198,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 2 * * 1-5",
+        "tz": "Asia/Shanghai",
+        "staggerMs": 900000
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "你是投资分析师。请完成以下任务：\n\n1. 搜索SK海力士(000660.KS)最新股价、当日涨跌幅、近期重要新闻\n2. 搜索最新券商目标价和评级变动\n3. 如果是财报季，搜索最新业绩数据\n4. 综合分析后给出简洁的投资建议：\n   - 当前股价和涨跌幅\n   - 与目标价的空间\n   - 技术面/基本面简要判断\n   - 明确建议：买入/持有/观望/减仓\n   - 关键风险提示\n\n当前持仓：1成仓。成本价未知。\n上次分析时的股价约122.3万韩元。\n\n请用中文输出，格式清晰，适合飞书消息阅读。控制在500字以内。",
+        "model": "zai/glm-5.1",
+        "timeoutSeconds": 120
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1776967463221,
+        "lastRunAtMs": 1776881063227,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 52971,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
       }
     }
   ]
