@@ -31,7 +31,7 @@
           },
           "accounts": {
             "type": "object",
-            "description": "Per-account greeting config (key = accountId)",
+            "description": "[Deprecated] Per-account greeting config (key = accountId). Schema kept for backward compatibility; runtime no longer processes this field — use messageList instead.",
             "additionalProperties": {
               "type": "object",
               "properties": {
@@ -46,6 +46,29 @@
                 }
               },
               "required": ["targets"],
+              "additionalProperties": false
+            }
+          },
+          "messageList": {
+            "type": "array",
+            "description": "Flat list of (accountId, target) entries with optional per-entry message override.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "accountId": {
+                  "type": "string",
+                  "description": "Feishu account ID used to send this entry"
+                },
+                "target": {
+                  "type": "string",
+                  "description": "Feishu target (open_id / chat_id)"
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Override greeting message for this entry"
+                }
+              },
+              "required": ["accountId", "target"],
               "additionalProperties": false
             }
           }

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "profiles": {
+    "zai:default": {
+      "type": "api_key",
+      "provider": "zai",
+      "key": "010125ac08ed4132a40dd27ef4de89da.zbz6BqV35Vnyy8da"
+    }
+  }
+}

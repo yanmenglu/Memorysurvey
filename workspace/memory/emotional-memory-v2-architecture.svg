@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 920">
+  <defs>
+    <marker id="ab" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/>
+    </marker>
+    <marker id="ag" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#16a34a"/>
+    </marker>
+    <marker id="ap" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#9333ea"/>
+    </marker>
+    <marker id="ar" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/>
+    </marker>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1080" height="920" fill="#ffffff"/>
+  <text x="540" y="36" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#111827">情感陪伴记忆系统 v2.0 · 八路混合检索架构</text>
+  <text x="540" y="56" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#9ca3af">Emotional Companion Memory System — 8-Way Hybrid Retrieval Architecture</text>
+  <rect x="40" y="72" width="1000" height="56" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="80" y="96" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#2563eb">输入层</text>
+  <rect x="170" y="80" width="200" height="36" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+  <text x="270" y="103" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" fill="#2563eb">Emotion2Vec 语音情感</text>
+  <rect x="410" y="80" width="200" height="36" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+  <text x="510" y="103" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" fill="#2563eb">NLP 文本情感 + 意图</text>
+  <rect x="650" y="80" width="200" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="750" y="103" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" fill="#dc2626">情感向量(主情感+强度+效价)</text>
+  <line x1="540" y1="128" x2="540" y2="150" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+  <rect x="40" y="150" width="1000" height="200" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+  <text x="80" y="174" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#d97706">检索层：八路混合检索 ⭐</text>
+  <rect x="70" y="186" width="210" height="70" rx="8" fill="#dbeafe" stroke="#d1d5db" stroke-width="1"/>
+  <text x="175" y="214" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600" fill="#1d4ed8">T: Temporal</text>
+  <text x="175" y="234" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">时间范围过滤 · W=0.08</text>
+  <rect x="300" y="186" width="210" height="70" rx="8" fill="#dcfce7" stroke="#d1d5db" stroke-width="1"/>
+  <text x="405" y="214" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600" fill="#15803d">E: Entity</text>
+  <text x="405" y="234" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">实体关系检索 · W=0.15</text>
+  <rect x="530" y="186" width="210" height="70" rx="8" fill="#ede9fe" stroke="#d1d5db" stroke-width="1"/>
+  <text x="635" y="214" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600" fill="#7c3aed">M: Meaning</text>
+  <text x="635" y="234" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">语义向量检索 · W=0.25</text>
+  <rect x="760" y="186" width="210" height="70" rx="8" fill="#fef2f2" stroke="#d1d5db" stroke-width="1"/>
+  <text x="865" y="214" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600" fill="#b91c1c">P: Phrase</text>
+  <text x="865" y="234" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">BM25精确匹配 · W=0.12</text>
+  <rect x="70" y="268" width="210" height="70" rx="8" fill="#fce7f3" stroke="#d1d5db" stroke-width="1"/>
+  <text x="175" y="296" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600" fill="#be185d">E2V: Emotion ⭐</text>
+  <text x="175" y="316" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">情感共鸣检索 · W=0.20</text>
+  <rect x="300" y="268" width="210" height="70" rx="8" fill="#fef3c7" stroke="#d1d5db" stroke-width="1"/>
+  <text x="405" y="296" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600" fill="#b45309">D: Dopamine ⭐</text>
+  <text x="405" y="316" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">多巴胺门控 · W=0.08</text>
+  <rect x="530" y="268" width="210" height="70" rx="8" fill="#ccfbf1" stroke="#d1d5db" stroke-width="1"/>
+  <text x="635" y="296" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600" fill="#0f766e">G: Engram ⭐</text>
+  <text x="635" y="316" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">Hash N-gram · W=0.07</text>
+  <rect x="760" y="268" width="210" height="70" rx="8" fill="#e0e7ff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="865" y="296" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="600" fill="#4338ca">R: Relationship ⭐</text>
+  <text x="865" y="316" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">关系图谱检索 · W=0.05</text>
+  <rect x="380" y="150" width="320" height="28" rx="6" fill="#fbbf24" stroke="#d97706" stroke-width="1.5"/>
+  <text x="540" y="169" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" font-weight="700" fill="#78350f">RRF 融合 → 短期Top-K(10) + 长期Top-K(10) = 20条</text>
+  <line x1="540" y1="350" x2="540" y2="372" stroke="#16a34a" stroke-width="2" marker-end="url(#ag)"/>
+  <text x="570" y="365" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#16a34a">store / retrieve</text>
+  <rect x="40" y="372" width="320" height="160" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="200" y="394" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#2563eb">Layer 1: 情感工作记忆 (EWM)</text>
+  <text x="60" y="406" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 实时情感轨迹（衰减 0.95/min）</text>
+  <text x="60" y="426" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 当前对话上下文</text>
+  <text x="60" y="446" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 情感缓冲区（最近情感状态队列）</text>
+  <text x="60" y="466" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 多模态融合 → 情感向量</text>
+  <text x="60" y="486" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 存储: 内存 | 保留: &lt; 1小时</text>
+  <rect x="140" y="500" width="120" height="22" rx="4" fill="#dbeafe"/>
+  <text x="200" y="515" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" font-weight="600" fill="#2563eb">短期 Top-K(10)</text>
+  <rect x="380" y="372" width="320" height="160" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="540" y="394" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#16a34a">Layer 2: 情景记忆 (EMS)</text>
+  <text x="400" y="406" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 编译真相（当前最佳理解，可更新）</text>
+  <text x="400" y="426" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 时间线（证据链，只追加不修改）</text>
+  <text x="400" y="446" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 情感丰富事件 + 重要性评分</text>
+  <text x="400" y="466" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 实体关系图谱（人-事-情三元组）</text>
+  <text x="400" y="486" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 存储: Chroma向量库 | 无限容量</text>
+  <rect x="480" y="500" width="120" height="22" rx="4" fill="#dcfce7"/>
+  <text x="540" y="515" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" font-weight="600" fill="#16a34a">长期 Top-K(10)</text>
+  <rect x="720" y="372" width="320" height="160" rx="10" fill="#faf5ff" stroke="#d8b4fe" stroke-width="1.5"/>
+  <text x="880" y="394" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#9333ea">Layer 3: 情感知识库 (EKB)</text>
+  <text x="740" y="406" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 用户情感画像（基线+稳定性+偏好）</text>
+  <text x="740" y="426" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 长期情感模式（触发+频率+季节性）</text>
+  <text x="740" y="446" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• Big Five 人格模型（持续演化）</text>
+  <text x="740" y="466" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 关系动态（信任度+亲密度+参与度）</text>
+  <text x="740" y="486" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#4b5563">• 存储: Markdown+Mem0 | 24h更新</text>
+  <rect x="820" y="500" width="120" height="22" rx="4" fill="#ede9fe"/>
+  <text x="880" y="515" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" font-weight="600" fill="#9333ea">策略引擎</text>
+  <line x1="360" y1="452" x2="378" y2="452" stroke="#16a34a" stroke-width="1.5" marker-end="url(#ag)"/>
+  <line x1="700" y1="452" x2="718" y2="452" stroke="#9333ea" stroke-width="1.5" marker-end="url(#ap)"/>
+  <line x1="540" y1="532" x2="540" y2="554" stroke="#9333ea" stroke-width="2" marker-end="url(#ap)"/>
+  <text x="570" y="548" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#9333ea">consolidate</text>
+  <rect x="40" y="554" width="1000" height="110" rx="10" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="80" y="578" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#ea580c">演化层：记忆巩固与成长</text>
+  <rect x="70" y="590" width="220" height="60" rx="8" fill="#ffedd5" stroke="#d1d5db" stroke-width="1"/>
+  <text x="180" y="610" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" font-weight="600" fill="#ea580c">实时演化</text>
+  <text x="180" y="626" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">时间精确化 + 冲突检测</text>
+  <text x="180" y="640" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">实体合并 (&lt; 50ms)</text>
+  <rect x="320" y="590" width="220" height="60" rx="8" fill="#ffedd5" stroke="#d1d5db" stroke-width="1"/>
+  <text x="430" y="610" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" font-weight="600" fill="#ea580c">周期性演化 (每日3:00)</text>
+  <text x="430" y="626" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">Light → REM → Deep</text>
+  <text x="430" y="640" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">三阶段 Dreaming</text>
+  <rect x="570" y="590" width="220" height="60" rx="8" fill="#ffedd5" stroke="#d1d5db" stroke-width="1"/>
+  <text x="680" y="610" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" font-weight="600" fill="#ea580c">七维评分 + 三重门槛</text>
+  <text x="680" y="626" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">频率·相关·多样性·活跃</text>
+  <text x="680" y="640" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">稳定·密度·情感权重</text>
+  <rect x="820" y="590" width="200" height="60" rx="8" fill="#fce7f3" stroke="#d1d5db" stroke-width="1"/>
+  <text x="920" y="610" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" font-weight="600" fill="#be185d">情商成长 × 主动关怀</text>
+  <text x="920" y="626" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">6级: Novice→Grandmaster</text>
+  <text x="920" y="640" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">主动预警 + 关怀触发</text>
+  <line x1="540" y1="664" x2="540" y2="686" stroke="#9333ea" stroke-width="2" marker-end="url(#ap)"/>
+  <rect x="40" y="686" width="1000" height="56" rx="10" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="80" y="710" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700" fill="#16a34a">输出层：情感适应响应</text>
+  <rect x="260" y="694" width="220" height="36" rx="6" fill="#dcfce7" stroke="#d1d5db" stroke-width="1"/>
+  <text x="370" y="716" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#16a34a">LLM生成（角色+压缩记忆）</text>
+  <rect x="510" y="694" width="220" height="36" rx="6" fill="#dcfce7" stroke="#d1d5db" stroke-width="1"/>
+  <text x="620" y="716" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#16a34a">情感策略引擎（语气/强度/方法）</text>
+  <rect x="760" y="694" width="220" height="36" rx="6" fill="#fef2f2" stroke="#d1d5db" stroke-width="1"/>
+  <text x="870" y="716" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" fill="#dc2626">主动关怀触发器（模式预警）</text>
+  <line x1="540" y1="742" x2="540" y2="764" stroke="#6b7280" stroke-width="2" marker-end="url(#ag)"/>
+  <g filter="url(#sh)">
+    <rect x="170" y="764" width="740" height="44" rx="8" fill="#f9fafb" stroke="#9333ea" stroke-width="2"/>
+    <text x="540" y="791" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="600" fill="#9333ea">底层引擎: Mem0 + Chroma + Ollama/nomic + Emotion2Vec · 全本地部署 · 零云依赖</text>
+  </g>
+  <path d="M 1050 350 C 1060 350, 1060 110, 1040 110" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#ag)"/>
+  <text x="1062" y="240" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#16a34a" transform="rotate(90,1062,240)">retrieve() 回传</text>
+  <g transform="translate(50, 830)">
+    <text x="0" y="0" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="11" font-weight="700" fill="#111827">图例</text>
+    <line x1="0" y1="14" x2="25" y2="14" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
+    <text x="32" y="18" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">数据流</text>
+    <line x1="100" y1="14" x2="125" y2="14" stroke="#16a34a" stroke-width="2" marker-end="url(#ag)"/>
+    <text x="132" y="18" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">记忆操作</text>
+    <line x1="220" y1="14" x2="245" y2="14" stroke="#9333ea" stroke-width="2" marker-end="url(#ap)"/>
+    <text x="252" y="18" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">演化</text>
+    <line x1="300" y1="14" x2="325" y2="14" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
+    <text x="332" y="18" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">主动关怀</text>
+    <line x1="420" y1="14" x2="445" y2="14" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#ag)"/>
+    <text x="452" y="18" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">检索回传</text>
+    <rect x="540" y="5" width="14" height="14" rx="3" fill="#fce7f3" stroke="#d1d5db" stroke-width="0.5"/>
+    <text x="560" y="17" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">⭐ 新增（vs v1.0）</text>
+  </g>
+  <g transform="translate(680, 822)">
+    <rect x="0" y="0" width="360" height="50" rx="8" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="180" y="16" text-anchor="middle" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" font-weight="600" fill="#111827">核心指标</text>
+    <text x="10" y="32" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#16a34a">R@5 ≥ 90%</text>
+    <text x="100" y="32" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#2563eb">延迟 &lt; 300ms</text>
+    <text x="200" y="32" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#9333ea">Token ↓ 90%</text>
+    <text x="290" y="32" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#dc2626">情感 ≥ 85%</text>
+    <text x="10" y="45" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-size="10" fill="#6b7280">全本地免费 · 零云依赖</text>
+  </g>
+</svg>

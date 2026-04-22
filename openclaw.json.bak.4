@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.4.9",
-    "lastTouchedAt": "2026-04-16T11:58:35.038Z"
+    "lastTouchedAt": "2026-04-20T15:45:26.662Z"
   },
   "wizard": {
     "lastRunAt": "2026-03-30T14:54:56.160Z",
@@ -37,10 +37,6 @@
         "source": "file",
         "path": "/home/gem/workspace/.force/openclaw/miaoda-openclaw-secrets.json",
         "mode": "json"
-      },
-      "zai-secret": {
-        "source": "file",
-        "path": "/home/gem/workspace/agent/.secrets/zai-api-key"
       }
     }
   },
@@ -183,20 +179,6 @@
             "contextWindow": 200000,
             "maxTokens": 16000,
             "api": "openai-completions"
-          }
-        ]
-      },
-      "zai": {
-        "baseUrl": "https://open.bigmodel.cn/api/cogscript/v1",
-        "apiKey": {
-          "source": "file",
-          "provider": "zai-secret",
-          "id": "value"
-        },
-        "models": [
-          {
-            "id": "glm-5",
-            "name": "GLM-5"
           }
         ]
       }
@@ -357,7 +339,7 @@
   "channels": {
     "feishu": {
       "enabled": true,
-      "appId": "cli_a96a01e2eb791bdf",
+      "appId": "cli_a9308d9530b95bd8",
       "appSecret": {
         "source": "file",
         "provider": "miaoda-secret-provider",
@@ -551,13 +533,26 @@
   },
   "plugins": {
     "allow": [
-      "openclaw-extension-miaoda",
+      "openclaw-lark",
       "openclaw-extension-miaoda-coding",
       "browser",
-      "openclaw-lark"
+      "openclaw-mem0-plugin",
+      "openclaw-extension-miaoda"
     ],
     "entries": {
       "feishu": {
+        "enabled": false
+      },
+      "openclaw-lark": {
+        "enabled": true
+      },
+      "openclaw-extension-miaoda-coding": {
+        "enabled": true
+      },
+      "browser": {
+        "enabled": true
+      },
+      "openclaw-mem0-plugin": {
         "enabled": false
       },
       "openclaw-extension-miaoda": {
@@ -570,50 +565,60 @@
             ]
           }
         }
-      },
-      "openclaw-extension-miaoda-coding": {
-        "enabled": true
-      },
-      "browser": {
-        "enabled": true
-      },
-      "openclaw-lark": {
-        "enabled": true
       }
     },
     "installs": {
-      "openclaw-extension-miaoda": {
+      "openclaw-lark": {
         "source": "npm",
-        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
-        "installPath": "./extensions/openclaw-extension-miaoda",
-        "version": "1.0.9",
-        "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
-        "resolvedVersion": "1.0.9",
-        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
-        "integrity": "sha512-McNeuPAUDLrMhT3yZuwk9A7pI262r2CK1N1KNQP6VuzymkDUjx2sTcJPCEBB3bFkdXd0yUU983/OhJiaJo+JWg==",
-        "shasum": "a3c75886e40b63f39a33a2660932f8afdae6a514",
-        "resolvedAt": "2026-04-11T09:27:06.639Z",
-        "installedAt": "2026-04-11T09:27:06.639Z"
+        "spec": "@lark-apaas/openclaw-lark",
+        "installPath": "./extensions/openclaw-lark",
+        "version": "2026.4.3",
+        "resolvedName": "@lark-apaas/openclaw-lark",
+        "resolvedVersion": "2026.4.3",
+        "resolvedSpec": "@lark-apaas/openclaw-lark@2026.4.3",
+        "integrity": "sha512-1eJ2WCvAYsnM9TPwPbEoD3nJtqNSOP2zOBV/3Vb9YQRg1kJJspEly5yCjiZt1wew4UhyN8Tcrp/XV78Qn747GA==",
+        "shasum": "e8d8cf05f8cb96cf5de4bca097c527eb9116e655",
+        "resolvedAt": "2026-04-03T06:27:44.706Z",
+        "installedAt": "2026-04-03T06:28:10.547Z"
       },
       "openclaw-extension-miaoda-coding": {
         "source": "npm",
         "spec": "@lark-apaas/openclaw-extension-miaoda-coding",
         "installPath": "./extensions/openclaw-extension-miaoda-coding",
-        "version": "1.0.8",
+        "version": "1.0.11",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda-coding",
-        "resolvedVersion": "1.0.8",
-        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda-coding@1.0.8",
-        "integrity": "sha512-uxlLtgH2CTwz56UTaZD+n/x1p2a3Q01o3Og7oLUJCm6izWHXFEI1SQhNnCPggrfSam49KFir8xB64tY4T9dt2Q==",
-        "shasum": "058eadf5bc71ae87f79b5096b9d96f4afb89a9db",
-        "resolvedAt": "2026-04-09T11:33:36.208Z",
-        "installedAt": "2026-04-09T11:33:37.171Z"
+        "resolvedVersion": "1.0.11",
+        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda-coding@1.0.11",
+        "integrity": "sha512-B2i3n367cR37UVJrDCTZSBljxUYzDZ4gWf3dw79XBdaZcq0G88XnkgyFmJoZijQd/HQP13xNBlfcLk4Lz2c6Bg==",
+        "shasum": "a6bf5efcec70bbd139ee7a75ea183e4f9751fd39",
+        "resolvedAt": "2026-04-13T14:40:18.926Z",
+        "installedAt": "2026-04-13T14:40:18.926Z"
       },
-      "openclaw-lark": {
-        "source": "archive",
-        "sourcePath": "/tmp/openclaw-lark-9q5bWv/larksuite-openclaw-lark-2026.3.26.tgz",
-        "installPath": "/home/gem/workspace/agent/extensions/openclaw-lark",
-        "version": "2026.3.26",
-        "installedAt": "2026-04-16T11:17:24.612Z"
+      "openclaw-mem0-plugin": {
+        "source": "npm",
+        "spec": "@shareclz/openclaw-mem0-plugin@1.1.2",
+        "installPath": "./extensions/openclaw-mem0-plugin",
+        "installedAt": "2026-04-13T03:13:10.564Z",
+        "version": "1.1.2",
+        "resolvedVersion": "1.1.2",
+        "resolvedName": "@shareclz/openclaw-mem0-plugin",
+        "resolvedSpec": "@shareclz/openclaw-mem0-plugin@1.1.2",
+        "resolvedAt": "2026-04-13T03:13:10.564Z",
+        "integrity": "sha512-j6m8oN6ykVc3a1/Bw0o7LmXmNApiGk6wxafrT0zW9m4UiqZe8LM4Y2LzvGEAnKwFdkUIkaSzpl/8Qp7MPy/zcQ==",
+        "shasum": "b1bdaa44917ce9535ba1acddb145ea0ed5d26bae"
+      },
+      "openclaw-extension-miaoda": {
+        "source": "npm",
+        "installPath": "./extensions/openclaw-extension-miaoda",
+        "version": "1.0.10",
+        "installedAt": "2026-04-14T12:21:23.090Z",
+        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.10",
+        "resolvedVersion": "1.0.10",
+        "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
+        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.10",
+        "resolvedAt": "2026-04-14T12:21:23.090Z",
+        "integrity": "sha512-aWXIBdzcjUQAdthiUjLhgGp8G0TMVB3wpAzR3wjscDRX7XAo1zhpmcWkBM0JNdrle1i3e5eB4hxVcLfn1yooNw==",
+        "shasum": "5ef5f6ef972d90b43091c79e8a1038a3052cc1f5"
       }
     }
   }

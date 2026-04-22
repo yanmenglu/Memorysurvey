@@ -79,6 +79,14 @@ _由每日记忆总结 Cron 任务维护。每次更新请记录日期和来源�
    - ICLR 2025 标准测试集（500 题）
    - 五大核心能力：信息提取、多会话推理、知识更新、时间推理、弃权
 
+7. **LoCoMo**（2026-04-21 新增）⭐ 互补基准
+   - 来源：Snap Research
+   - 主页：https://snap-research.github.io/locomo/
+   - 1986 个评测问题，对话 200-400 轮
+   - 4 类推理：单跳、多跳、时序、开放域
+   - 与 LongMemEval 互补——LoCoMo 侧重超长对话，LongMemEval 侧重全面能力
+   - 各框架表现：Mem0 ↑26%、Zep ~78.94%、TiMem 75.30%
+
 ### 架构设计（已确定）
 
 **终极架构：六路混合检索**：
@@ -137,13 +145,14 @@ RRF 融合 → 95%+ 准确率
 
 ### 关键文档
 
-- **完整设计方案**：`memory/Complete_Memory_System_Design.md`（20KB）
+- **完整设计方案**：`memory/Complete_Memory_System_Design.md`（已更新：2026-04-18，新增AI陪伴产品实践章节）
 - **飞书文档**：https://www.feishu.cn/docx/Hn0OdWIovopVETx7aKCcX16rnhe
 - **Hindsight 调研**：`memory/2026-04-07-memory-system-architecture-design.md`
 - **MemPalace 调研**：`memory/MemPalace_Research.md`
 - **LongMemEval 调研**：`memory/LongMemEval_Benchmark_Research.md`
 - **D-MEM 调研**：`memory/D-MEM_Research.md`
 - **Engram 调研**：`memory/Engram_DeepSeek_V4_Research.md`
+- **AI陪伴产品实践**：王登科（奇绩创坛）分享，已整合到完整设计方案
 
 ---
 
@@ -367,6 +376,57 @@ RRF 融合 → 95%+ 准确率
 
 ---
 
+## 🔧 OpenClaw 记忆系统架构分析（2026-04-17）
+
+### 系统架构
+OpenClaw 采用**三层架构**：
+- **用户交互层**：memory_search、memory_get、CLI命令
+- **记忆插件层**：memory-core（默认）、memory-lancedb（可选）、memory-wiki（可选）
+- **存储层**：MEMORY.md（长期记忆）、memory/*.md（每日笔记）、SQLite索引
+
+### 核心技术
+1. **混合搜索**：向量搜索（权重0.7）+ BM25（权重0.3），候选结果放大4x
+2. **Dreaming机制**：三阶段模型（Light、REM、Deep），记忆巩固和晋升
+3. **智能分块**：400 tokens + 80 tokens重叠，保证上下文完整性
+4. **多语言支持**：CJK三字母分词，增量索引，自动重建
+
+### 与记忆系统对比
+| 维度 | OpenClaw实现 | 我们的设计 | 差距 |
+|------|-------------|-----------|------|
+| 检索技术 | 混合检索 | 六路混合 | 需扩展 |
+| 情感感知 | ❌ | ✅ Emotion2Vec | **关键差异** |
+| 向量维度 | 1536 | 768 | 需配置 |
+| 多跳推理 | ❌ | ✅ D-MEM | 需实现 |
+| O(1)检索 | ❌ | ✅ Engram | 需实现 |
+
+### 关键优势
+- 已具备完整记忆框架
+- 智能分块和增量索引技术成熟
+- 多语言支持和CJK分词能力
+- Dreaming记忆巩固机制
+
+---
+
+## ⚠️ 系统问题与限制
+
+### 1. API权限限制（2026-04-17发现）
+- **问题**：飞书工具需要用户授权才能访问日历和消息
+- **影响**：秘书龙虾无法获取具体日程和待办事项
+- **状态**：持续存在，影响提醒服务质量
+- **建议**：用户需要开通相关权限
+
+### 2. Cron任务限流
+- **问题**：glm-5模型下容易出现429限流失败
+- **历史**：2026-04-10晚间连续4次失败
+- **建议**：增加重试延迟机制或降级处理
+
+### 3. 秘书龙虾系统状态
+- **运行状态**：基本正常，但受API权限限制
+- **安全验证**：有效工作（成功拒绝未授权API密钥请求）
+- **服务模式**：基于现有MEMORY.md提供通用提醒和建议
+
+---
+
 ## 🔗 关键资源
 
 ### GitHub 仓库
@@ -374,6 +434,7 @@ RRF 融合 → 95%+ 准确率
 - LongMemEval: https://github.com/xiaowu0162/longmemeval
 - Hindsight: https://github.com/vectorize-io/hindsight
 - GBrain: https://github.com/garrytan/gbrain
+- OpenClaw: https://github.com/openclaw/openclaw
 
 ### 论文
 - D-MEM: https://arxiv.org/abs/2603.14597v1
@@ -387,4 +448,45 @@ RRF 融合 → 95%+ 准确率
 
 ---
 
-_最后更新：2026-04-16（每日记忆总结 Cron 任务）_
+_最后更新：2026-04-21（每日记忆总结 Cron 任务）_
+
+## 📈 近期进展（2026-04-21）
+
+### 达尔文 Skill 安装（2026-04-21）
+- 安装了**达尔文.skill**（Agent Skill 自动优化工具）
+- 受 Karpathy autoresearch 启发，8 维度评估 SKILL.md 质量
+- 核心循环：评估→改进→实测→确认→保留/回滚（棘轮机制）
+- 待 Gateway 重启生效
+
+### LoCoMo 基准调研（2026-04-21）
+- 调研了 Snap Research 的 LoCoMo 基准，与 LongMemEval 互补
+- 建议评测时两个基准都跑
+
+### 遗留问题
+- 飞书授权持续过期，Cron 提醒无法拉取真实数据
+- glm-5 模型仍有 429 限流风险，已切换 glm-5.1
+
+---
+
+## 📈 历史进展（2026-04-18）
+
+### Omni架构调研完成
+- **完成时间**：2026-04-18
+- **调研对象**：三大Omni架构（OmniXtreme、Skild AI Omni-Bodied、Omni-Manip）
+- **关键成果**：
+  - OmniXtreme：流匹配生成式控制，24种极限动作，91%+成功率
+  - Skild AI：全载体大脑，跨形态泛化60-80%，硬件成本$4,000-$15,000
+  - Omni-Manip：360° LiDAR端到端操作，无盲区设计
+- **记忆系统启示**：流匹配蒸馏、情境学习、时间注意力、残差更新等技术
+- **文档位置**：`memory/Omni_Architecture_Research.md`
+
+### 架构图分析启动
+- **启动时间**：2026-04-18
+- **用户需求**：高情商记忆系统架构图的训练模型和数据成本估算
+- **当前状态**：已开始图片分析，待完成成本估算
+- **重要性**：核心项目的关键技术验证
+
+### 系统状态记录
+- **Cron任务状态**：晚间提醒任务失败（权限问题），待办提醒任务完成
+- **API权限**：飞书权限限制持续存在，影响服务质量
+- **记忆总结**：每日记忆总结Cron任务正常运行

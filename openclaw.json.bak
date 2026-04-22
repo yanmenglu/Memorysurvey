@@ -1,12 +1,12 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.4.9",
-    "lastTouchedAt": "2026-04-16T12:49:05.399Z"
+    "lastTouchedAt": "2026-04-20T20:26:39.129Z"
   },
   "wizard": {
-    "lastRunAt": "2026-03-30T14:54:56.160Z",
-    "lastRunVersion": "2026.3.24",
-    "lastRunCommand": "doctor",
+    "lastRunAt": "2026-04-20T15:52:25.131Z",
+    "lastRunVersion": "2026.4.9",
+    "lastRunCommand": "onboard",
     "lastRunMode": "local"
   },
   "update": {
@@ -28,20 +28,15 @@
   },
   "secrets": {
     "providers": {
-      "miaoda-secret-provider": {
-        "source": "file",
-        "path": "/home/gem/workspace/.force/openclaw/miaoda-openclaw-secrets.json",
-        "mode": "json"
-      },
-      "zai-secret": {
-        "source": "file",
-        "path": "/home/gem/workspace/agent/.secrets/zai-api-key",
-        "mode": "singleValue"
-      },
       "miaoda-provider": {
         "source": "file",
         "path": "/home/gem/workspace/.force/openclaw/miaoda-provider-key",
         "mode": "singleValue"
+      },
+      "miaoda-secret-provider": {
+        "source": "file",
+        "path": "/home/gem/workspace/.force/openclaw/miaoda-openclaw-secrets.json",
+        "mode": "json"
       }
     }
   },
@@ -188,25 +183,229 @@
         ]
       },
       "zai": {
-        "baseUrl": "https://open.bigmodel.cn/api/cogscript/v1",
-        "apiKey": {
-          "source": "file",
-          "provider": "zai-secret",
-          "id": "value"
-        },
+        "baseUrl": "https://open.bigmodel.cn/api/coding/paas/v4",
+        "api": "openai-completions",
         "models": [
           {
+            "id": "glm-5.1",
+            "name": "GLM-5.1",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 1.2,
+              "output": 4,
+              "cacheRead": 0.24,
+              "cacheWrite": 0
+            },
+            "contextWindow": 202800,
+            "maxTokens": 131100
+          },
+          {
             "id": "glm-5",
-            "name": "GLM-5"
+            "name": "GLM-5",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 1,
+              "output": 3.2,
+              "cacheRead": 0.2,
+              "cacheWrite": 0
+            },
+            "contextWindow": 202800,
+            "maxTokens": 131100
+          },
+          {
+            "id": "glm-5-turbo",
+            "name": "GLM-5 Turbo",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 1.2,
+              "output": 4,
+              "cacheRead": 0.24,
+              "cacheWrite": 0
+            },
+            "contextWindow": 202800,
+            "maxTokens": 131100
+          },
+          {
+            "id": "glm-5v-turbo",
+            "name": "GLM-5V Turbo",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 1.2,
+              "output": 4,
+              "cacheRead": 0.24,
+              "cacheWrite": 0
+            },
+            "contextWindow": 202800,
+            "maxTokens": 131100
+          },
+          {
+            "id": "glm-4.7",
+            "name": "GLM-4.7",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.6,
+              "output": 2.2,
+              "cacheRead": 0.11,
+              "cacheWrite": 0
+            },
+            "contextWindow": 204800,
+            "maxTokens": 131072
+          },
+          {
+            "id": "glm-4.7-flash",
+            "name": "GLM-4.7 Flash",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.07,
+              "output": 0.4,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 131072
+          },
+          {
+            "id": "glm-4.7-flashx",
+            "name": "GLM-4.7 FlashX",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.06,
+              "output": 0.4,
+              "cacheRead": 0.01,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 128000
+          },
+          {
+            "id": "glm-4.6",
+            "name": "GLM-4.6",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.6,
+              "output": 2.2,
+              "cacheRead": 0.11,
+              "cacheWrite": 0
+            },
+            "contextWindow": 204800,
+            "maxTokens": 131072
+          },
+          {
+            "id": "glm-4.6v",
+            "name": "GLM-4.6V",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0.3,
+              "output": 0.9,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 128000,
+            "maxTokens": 32768
+          },
+          {
+            "id": "glm-4.5",
+            "name": "GLM-4.5",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.6,
+              "output": 2.2,
+              "cacheRead": 0.11,
+              "cacheWrite": 0
+            },
+            "contextWindow": 131072,
+            "maxTokens": 98304
+          },
+          {
+            "id": "glm-4.5-air",
+            "name": "GLM-4.5 Air",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.2,
+              "output": 1.1,
+              "cacheRead": 0.03,
+              "cacheWrite": 0
+            },
+            "contextWindow": 131072,
+            "maxTokens": 98304
+          },
+          {
+            "id": "glm-4.5-flash",
+            "name": "GLM-4.5 Flash",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 131072,
+            "maxTokens": 98304
+          },
+          {
+            "id": "glm-4.5v",
+            "name": "GLM-4.5V",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0.6,
+              "output": 1.8,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 64000,
+            "maxTokens": 16384
           }
         ]
       }
-    }
+    },
+    "mode": "merge"
   },
   "agents": {
     "defaults": {
       "model": {
-        "primary": "zai/glm-5"
+        "primary": "zai/glm-5.1"
       },
       "imageModel": "miaoda/miaoda-auto-multimodal",
       "imageGenerationModel": {
@@ -222,11 +421,8 @@
         "miaoda/miaoda-model-flash": {
           "alias": "Miaoda Flash"
         },
-        "zai/glm-5": {
-          "alias": "GLM-5"
-        },
         "miaoda/glm-5": {
-          "alias": "GLM-5 (妙搭)"
+          "alias": "GLM-5.1"
         },
         "miaoda/qwen-3.6-plus": {
           "alias": "Qwen 3.6"
@@ -236,6 +432,9 @@
         },
         "miaoda/doubao-seed-2.0-pro": {
           "alias": "豆包 Seed 2.0 Pro"
+        },
+        "zai/glm-5.1": {
+          "alias": "GLM"
         }
       },
       "workspace": "/home/gem/workspace/agent/workspace",
@@ -405,7 +604,8 @@
         "https://miaoda.feishu.cn",
         "http://localhost:8080"
       ],
-      "dangerouslyDisableDeviceAuth": true
+      "dangerouslyDisableDeviceAuth": true,
+      "allowInsecureAuth": true
     },
     "auth": {
       "mode": "token",
@@ -555,14 +755,27 @@
   },
   "plugins": {
     "allow": [
-      "openclaw-extension-miaoda",
+      "openclaw-lark",
       "openclaw-extension-miaoda-coding",
       "browser",
-      "openclaw-lark",
+      "openclaw-mem0-plugin",
+      "openclaw-extension-miaoda",
       "zai"
     ],
     "entries": {
       "feishu": {
+        "enabled": false
+      },
+      "openclaw-lark": {
+        "enabled": true
+      },
+      "openclaw-extension-miaoda-coding": {
+        "enabled": true
+      },
+      "browser": {
+        "enabled": true
+      },
+      "openclaw-mem0-plugin": {
         "enabled": false
       },
       "openclaw-extension-miaoda": {
@@ -576,52 +789,89 @@
           }
         }
       },
-      "openclaw-extension-miaoda-coding": {
-        "enabled": true
-      },
-      "browser": {
-        "enabled": true
-      },
-      "openclaw-lark": {
-        "enabled": true
-      },
       "zai": {
         "enabled": true
       }
     },
     "installs": {
-      "openclaw-extension-miaoda": {
+      "openclaw-lark": {
         "source": "npm",
-        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
-        "installPath": "./extensions/openclaw-extension-miaoda",
-        "version": "1.0.9",
-        "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
-        "resolvedVersion": "1.0.9",
-        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.9",
-        "integrity": "sha512-McNeuPAUDLrMhT3yZuwk9A7pI262r2CK1N1KNQP6VuzymkDUjx2sTcJPCEBB3bFkdXd0yUU983/OhJiaJo+JWg==",
-        "shasum": "a3c75886e40b63f39a33a2660932f8afdae6a514",
-        "resolvedAt": "2026-04-11T09:27:06.639Z",
-        "installedAt": "2026-04-11T09:27:06.639Z"
+        "spec": "@lark-apaas/openclaw-lark",
+        "installPath": "./extensions/openclaw-lark",
+        "version": "2026.4.3",
+        "resolvedName": "@lark-apaas/openclaw-lark",
+        "resolvedVersion": "2026.4.3",
+        "resolvedSpec": "@lark-apaas/openclaw-lark@2026.4.3",
+        "integrity": "sha512-1eJ2WCvAYsnM9TPwPbEoD3nJtqNSOP2zOBV/3Vb9YQRg1kJJspEly5yCjiZt1wew4UhyN8Tcrp/XV78Qn747GA==",
+        "shasum": "e8d8cf05f8cb96cf5de4bca097c527eb9116e655",
+        "resolvedAt": "2026-04-03T06:27:44.706Z",
+        "installedAt": "2026-04-03T06:28:10.547Z"
       },
       "openclaw-extension-miaoda-coding": {
         "source": "npm",
         "spec": "@lark-apaas/openclaw-extension-miaoda-coding",
         "installPath": "./extensions/openclaw-extension-miaoda-coding",
-        "version": "1.0.8",
+        "version": "1.0.11",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda-coding",
-        "resolvedVersion": "1.0.8",
-        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda-coding@1.0.8",
-        "integrity": "sha512-uxlLtgH2CTwz56UTaZD+n/x1p2a3Q01o3Og7oLUJCm6izWHXFEI1SQhNnCPggrfSam49KFir8xB64tY4T9dt2Q==",
-        "shasum": "058eadf5bc71ae87f79b5096b9d96f4afb89a9db",
-        "resolvedAt": "2026-04-09T11:33:36.208Z",
-        "installedAt": "2026-04-09T11:33:37.171Z"
+        "resolvedVersion": "1.0.11",
+        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda-coding@1.0.11",
+        "integrity": "sha512-B2i3n367cR37UVJrDCTZSBljxUYzDZ4gWf3dw79XBdaZcq0G88XnkgyFmJoZijQd/HQP13xNBlfcLk4Lz2c6Bg==",
+        "shasum": "a6bf5efcec70bbd139ee7a75ea183e4f9751fd39",
+        "resolvedAt": "2026-04-13T14:40:18.926Z",
+        "installedAt": "2026-04-13T14:40:18.926Z"
       },
-      "openclaw-lark": {
-        "source": "archive",
-        "sourcePath": "/tmp/openclaw-lark-9q5bWv/larksuite-openclaw-lark-2026.3.26.tgz",
-        "installPath": "/home/gem/workspace/agent/extensions/openclaw-lark",
-        "version": "2026.3.26",
-        "installedAt": "2026-04-16T11:17:24.612Z"
+      "openclaw-mem0-plugin": {
+        "source": "npm",
+        "spec": "@shareclz/openclaw-mem0-plugin@1.1.2",
+        "installPath": "./extensions/openclaw-mem0-plugin",
+        "installedAt": "2026-04-13T03:13:10.564Z",
+        "version": "1.1.2",
+        "resolvedVersion": "1.1.2",
+        "resolvedName": "@shareclz/openclaw-mem0-plugin",
+        "resolvedSpec": "@shareclz/openclaw-mem0-plugin@1.1.2",
+        "resolvedAt": "2026-04-13T03:13:10.564Z",
+        "integrity": "sha512-j6m8oN6ykVc3a1/Bw0o7LmXmNApiGk6wxafrT0zW9m4UiqZe8LM4Y2LzvGEAnKwFdkUIkaSzpl/8Qp7MPy/zcQ==",
+        "shasum": "b1bdaa44917ce9535ba1acddb145ea0ed5d26bae"
+      },
+      "openclaw-extension-miaoda": {
+        "source": "npm",
+        "installPath": "./extensions/openclaw-extension-miaoda",
+        "version": "1.0.10",
+        "installedAt": "2026-04-14T12:21:23.090Z",
+        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.10",
+        "resolvedVersion": "1.0.10",
+        "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
+        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.10",
+        "resolvedAt": "2026-04-14T12:21:23.090Z",
+        "integrity": "sha512-aWXIBdzcjUQAdthiUjLhgGp8G0TMVB3wpAzR3wjscDRX7XAo1zhpmcWkBM0JNdrle1i3e5eB4hxVcLfn1yooNw==",
+        "shasum": "5ef5f6ef972d90b43091c79e8a1038a3052cc1f5"
+      }
+    }
+  },
+  "auth": {
+    "profiles": {
+      "zai:default": {
+        "provider": "zai",
+        "mode": "api_key"
+      }
+    }
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "command-logger": {
+          "enabled": true
+        },
+        "session-memory": {
+          "enabled": true
+        },
+        "bootstrap-extra-files": {
+          "enabled": true
+        },
+        "boot-md": {
+          "enabled": true
+        }
       }
     }
   }

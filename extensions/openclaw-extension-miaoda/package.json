@@ -1,6 +1,6 @@
 {
   "name": "@lark-apaas/openclaw-extension-miaoda",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "description": "妙搭 OpenClaw 插件",
   "type": "module",
   "scripts": {

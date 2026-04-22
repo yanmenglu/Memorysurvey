@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "lastGood": {
+    "zai": "zai:default"
+  },
+  "usageStats": {
+    "zai:default": {
+      "errorCount": 0,
+      "lastUsed": 1776864937649,
+      "lastFailureAt": 1776850535122
+    }
+  }
+}

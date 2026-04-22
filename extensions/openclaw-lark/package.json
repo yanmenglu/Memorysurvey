@@ -1,6 +1,6 @@
 {
-  "name": "@larksuite/openclaw-lark",
-  "version": "2026.4.8",
+  "name": "@lark-apaas/openclaw-lark",
+  "version": "2026.4.3",
   "description": "OpenClaw Lark/Feishu channel plugin",
   "exports": {
     ".": {
@@ -12,9 +12,7 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "bin": {
-    "openclaw-lark": "bin/openclaw-lark.js"
-  },
+  "bin": "bin/openclaw-lark.js",
   "files": [
     "**/*"
   ],
@@ -54,7 +52,7 @@
       "quickstartAllowFrom": true
     },
     "install": {
-      "npmSpec": "@larksuite/openclaw-lark",
+      "npmSpec": "@lark-apaas/openclaw-lark",
       "localPath": "extensions/feishu",
       "defaultChoice": "npm"
     }
