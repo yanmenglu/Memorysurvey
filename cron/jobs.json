@@ -119,7 +119,7 @@
       "description": "每个工作日早上10点(北京时间)抓取SK海力士最新数据分析并提醒用户",
       "enabled": true,
       "createdAtMs": 1776878958438,
-      "updatedAtMs": 1776881116198,
+      "updatedAtMs": 1776967527265,
       "schedule": {
         "kind": "cron",
         "expr": "0 2 * * 1-5",
@@ -139,11 +139,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1776967463221,
-        "lastRunAtMs": 1776881063227,
+        "nextRunAtMs": 1777226663221,
+        "lastRunAtMs": 1776967463223,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 52971,
+        "lastDurationMs": 64042,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
