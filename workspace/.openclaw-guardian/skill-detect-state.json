@@ -3,115 +3,115 @@
     "skill_name": "company-investment-research",
     "skill_hash": "66999ebaa82e3d69d102b7c8e5870143a4d8eb6db55698b974dabdceaae98963",
     "is_detected": true,
-    "last_detect_ts": 1776870689433
+    "last_detect_ts": 1776957170203
   },
   "fireworks-tech-graph": {
     "skill_name": "fireworks-tech-graph",
     "skill_hash": "40dc9d278078382dc506564c3522c00bcceb7a12b9bc3b755d606445db5d27e9",
     "is_detected": true,
-    "last_detect_ts": 1776870690193
+    "last_detect_ts": 1776957171033
   },
   "darwin-skill": {
     "skill_name": "darwin-skill",
     "skill_hash": "c4717d84fc9510d3ee875ba1e102c46d8cccb3785e94b64b7996e2cd79fd3d8c",
     "is_detected": true,
-    "last_detect_ts": 1776870691592
+    "last_detect_ts": 1776957172971
   },
   "emotional-intelligence": {
     "skill_name": "emotional-intelligence",
     "skill_hash": "d5dae8a88382178ffd901436f74445f218bf63f6f0a4ba5e88af64bb03f2db13",
     "is_detected": true,
-    "last_detect_ts": 1776866468455
+    "last_detect_ts": 1776953367600
   },
   "investment-lobster": {
     "skill_name": "investment-lobster",
     "skill_hash": "026e3074cd257f5697ebc4859364009227b421f4e367d99a6581d993e0b645d8",
     "is_detected": true,
-    "last_detect_ts": 1776870692834
+    "last_detect_ts": 1776957173095
   },
   "life-lobster": {
     "skill_name": "life-lobster",
     "skill_hash": "679bda755f2b55d28ee3cef181c6a51bd5db32cca56f9f52b9a1a5a8d9071ede",
     "is_detected": true,
-    "last_detect_ts": 1776870692952
+    "last_detect_ts": 1776957173233
   },
   "researcher-lobster": {
     "skill_name": "researcher-lobster",
     "skill_hash": "45470b9de988150051bbcebae8f4be71313e725062382622cc262154f7a65c89",
     "is_detected": true,
-    "last_detect_ts": 1776870693070
+    "last_detect_ts": 1776957173358
   },
   "secretary-lobster": {
     "skill_name": "secretary-lobster",
     "skill_hash": "286050ed63a3684bf0eae8692eade60516ee139146c3274aa2f45b775fffe562",
     "is_detected": true,
-    "last_detect_ts": 1776871294899
+    "last_detect_ts": 1776957775092
   },
   "spec-kit": {
     "skill_name": "spec-kit",
     "skill_hash": "fead3dff5b6ee6899e98f9cc758406f2d6cb443042bae3070580c14cbb381b31",
     "is_detected": true,
-    "last_detect_ts": 1776870693189
+    "last_detect_ts": 1776957173509
   },
   "us-stock-tracker": {
     "skill_name": "us-stock-tracker",
     "skill_hash": "ebbf6b25844df6bb12b90531182b57f19090dc22fabd4067a6c48bf4b4bdfdfc",
     "is_detected": true,
-    "last_detect_ts": 1776870693312
+    "last_detect_ts": 1776957173647
   },
   "video-subtitle-extractor": {
     "skill_name": "video-subtitle-extractor",
     "skill_hash": "1ff854c20e4a327ef61f98ea4b797b272aaace2deb2c5dbbf0b24a801499e693",
     "is_detected": true,
-    "last_detect_ts": 1776870693425
+    "last_detect_ts": 1776957173792
   },
   "wechat-article-crawler": {
     "skill_name": "wechat-article-crawler",
     "skill_hash": "37ae450bc90459041c335fafc28a2a596fa4c0f0cc2d12b8ef4d74a4b48a09fb",
     "is_detected": true,
-    "last_detect_ts": 1776871295757
+    "last_detect_ts": 1776957775188
   },
   "miaoda-doc-parse": {
     "skill_name": "miaoda-doc-parse",
     "skill_hash": "7231819ac3d12a7973b39fb1eae7720b6bf2e0eeffce7fe1ae9ee896b194a9ac",
     "is_detected": true,
-    "last_detect_ts": 1776870693546
+    "last_detect_ts": 1776957173915
   },
   "miaoda-image-understanding": {
     "skill_name": "miaoda-image-understanding",
     "skill_hash": "634be6da33eb371bc7be29dbb5ba5e0b023c5627ba459132ed1a6ae21747cb1d",
     "is_detected": true,
-    "last_detect_ts": 1776870693675
+    "last_detect_ts": 1776957174061
   },
   "miaoda-speech-to-text": {
     "skill_name": "miaoda-speech-to-text",
     "skill_hash": "dd3749c6d3a2dc9f956de8dad441f928ce930ea8184d00109377225fbe6dbe96",
     "is_detected": true,
-    "last_detect_ts": 1776870693793
+    "last_detect_ts": 1776957174197
   },
   "miaoda-text-gen-image": {
     "skill_name": "miaoda-text-gen-image",
     "skill_hash": "3d4f18cb60e49c05493f5bccef2132ab58f3e90014d59d48687a914d412b8e9b",
     "is_detected": true,
-    "last_detect_ts": 1776870693908
+    "last_detect_ts": 1776957174353
   },
   "miaoda-web-fetch": {
     "skill_name": "miaoda-web-fetch",
     "skill_hash": "abd8dd28606b44de1e7a92594cacc8280976d3efe9a45cc072396d9da1cce615",
     "is_detected": true,
-    "last_detect_ts": 1776870693997
+    "last_detect_ts": 1776957174478
   },
   "miaoda-web-search": {
     "skill_name": "miaoda-web-search",
     "skill_hash": "745b334cd7d47f3bbedfb9fdf729a3cdd902655bee59fecd39cd88cb74ad8143",
     "is_detected": true,
-    "last_detect_ts": 1776870694138
+    "last_detect_ts": 1776957174627
   },
   "tech-architecture-doc": {
     "skill_name": "tech-architecture-doc",
     "skill_hash": "fc997de1f50c957426354f1006abf997b49a01640014390712035b14019e629e",
     "is_detected": true,
-    "last_detect_ts": 1776870694268
+    "last_detect_ts": 1776957174761
   },
   "socrates": {
     "skill_name": "socrates",
