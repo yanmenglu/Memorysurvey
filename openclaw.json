@@ -412,7 +412,7 @@
   },
   "agents": {
     "defaults": {
-"model": {
+      "model": {
         "primary": "zai/glm-5.1"
       },
       "imageModel": "miaoda/miaoda-auto-multimodal",
@@ -777,6 +777,9 @@
       },
       "obsidian": {
         "enabled": false
+      },
+      "karpathy-llm-wiki": {
+        "enabled": true
       }
     }
   },

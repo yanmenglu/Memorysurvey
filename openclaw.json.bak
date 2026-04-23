@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.4.9",
-    "lastTouchedAt": "2026-04-20T20:26:39.129Z"
+    "lastTouchedVersion": "2026.3.24",
+    "lastTouchedAt": "2026-04-21T15:03:24.451Z"
   },
   "wizard": {
     "lastRunAt": "2026-04-20T15:52:25.131Z",
@@ -40,7 +40,16 @@
       }
     }
   },
+  "auth": {
+    "profiles": {
+      "zai:default": {
+        "provider": "zai",
+        "mode": "api_key"
+      }
+    }
+  },
   "models": {
+    "mode": "merge",
     "providers": {
       "miaoda": {
         "baseUrl": "https://innerapi.aiforce.cloud/innerapi/api/v1/sgw/model/proxy",
@@ -61,6 +70,7 @@
           {
             "id": "miaoda-model-auto",
             "name": "妙搭",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -72,12 +82,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "miaoda-auto-multimodal",
             "name": "妙搭多模态",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text",
@@ -90,12 +100,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "miaoda-model-flash",
             "name": "妙搭 Flash",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -107,12 +117,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "glm-5",
             "name": "GLM-5.1",
+            "api": "openai-completions",
             "reasoning": true,
             "input": [
               "text"
@@ -124,12 +134,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 30000,
-            "api": "openai-completions"
+            "maxTokens": 30000
           },
           {
             "id": "qwen-3.6-plus",
             "name": "Qwen 3.6",
+            "api": "openai-completions",
             "reasoning": true,
             "input": [
               "text",
@@ -142,12 +152,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 16000,
-            "api": "openai-completions"
+            "maxTokens": 16000
           },
           {
             "id": "minimax-m2.7",
             "name": "MiniMax M2.7",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -159,12 +169,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 16000,
-            "api": "openai-completions"
+            "maxTokens": 16000
           },
           {
             "id": "doubao-seed-2.0-pro",
             "name": "豆包 Seed 2.0 Pro",
+            "api": "openai-completions",
             "reasoning": true,
             "input": [
               "text",
@@ -177,8 +187,7 @@
               "cacheWrite": 0
             },
             "contextWindow": 200000,
-            "maxTokens": 16000,
-            "api": "openai-completions"
+            "maxTokens": 16000
           }
         ]
       },
@@ -399,12 +408,11 @@
           }
         ]
       }
-    },
-    "mode": "merge"
+    }
   },
   "agents": {
     "defaults": {
-      "model": {
+"model": {
         "primary": "zai/glm-5.1"
       },
       "imageModel": "miaoda/miaoda-auto-multimodal",
@@ -557,6 +565,25 @@
   "session": {
     "dmScope": "per-channel-peer"
   },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "command-logger": {
+          "enabled": true
+        },
+        "session-memory": {
+          "enabled": true
+        },
+        "bootstrap-extra-files": {
+          "enabled": true
+        },
+        "boot-md": {
+          "enabled": true
+        }
+      }
+    }
+  },
   "channels": {
     "feishu": {
       "enabled": true,
@@ -604,8 +631,8 @@
         "https://miaoda.feishu.cn",
         "http://localhost:8080"
       ],
-      "dangerouslyDisableDeviceAuth": true,
-      "allowInsecureAuth": true
+      "allowInsecureAuth": true,
+      "dangerouslyDisableDeviceAuth": true
     },
     "auth": {
       "mode": "token",
@@ -760,7 +787,8 @@
       "browser",
       "openclaw-mem0-plugin",
       "openclaw-extension-miaoda",
-      "zai"
+      "zai",
+      "openclaw-guardian-plugin"
     ],
     "entries": {
       "feishu": {
@@ -790,6 +818,9 @@
         }
       },
       "zai": {
+        "enabled": true
+      },
+      "openclaw-guardian-plugin": {
         "enabled": true
       }
     },
@@ -824,54 +855,40 @@
         "source": "npm",
         "spec": "@shareclz/openclaw-mem0-plugin@1.1.2",
         "installPath": "./extensions/openclaw-mem0-plugin",
-        "installedAt": "2026-04-13T03:13:10.564Z",
         "version": "1.1.2",
-        "resolvedVersion": "1.1.2",
         "resolvedName": "@shareclz/openclaw-mem0-plugin",
+        "resolvedVersion": "1.1.2",
         "resolvedSpec": "@shareclz/openclaw-mem0-plugin@1.1.2",
-        "resolvedAt": "2026-04-13T03:13:10.564Z",
         "integrity": "sha512-j6m8oN6ykVc3a1/Bw0o7LmXmNApiGk6wxafrT0zW9m4UiqZe8LM4Y2LzvGEAnKwFdkUIkaSzpl/8Qp7MPy/zcQ==",
-        "shasum": "b1bdaa44917ce9535ba1acddb145ea0ed5d26bae"
+        "shasum": "b1bdaa44917ce9535ba1acddb145ea0ed5d26bae",
+        "resolvedAt": "2026-04-13T03:13:10.564Z",
+        "installedAt": "2026-04-13T03:13:10.564Z"
       },
       "openclaw-extension-miaoda": {
         "source": "npm",
+        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.10",
         "installPath": "./extensions/openclaw-extension-miaoda",
         "version": "1.0.10",
-        "installedAt": "2026-04-14T12:21:23.090Z",
-        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.10",
-        "resolvedVersion": "1.0.10",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
+        "resolvedVersion": "1.0.10",
         "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.10",
-        "resolvedAt": "2026-04-14T12:21:23.090Z",
         "integrity": "sha512-aWXIBdzcjUQAdthiUjLhgGp8G0TMVB3wpAzR3wjscDRX7XAo1zhpmcWkBM0JNdrle1i3e5eB4hxVcLfn1yooNw==",
-        "shasum": "5ef5f6ef972d90b43091c79e8a1038a3052cc1f5"
-      }
-    }
-  },
-  "auth": {
-    "profiles": {
-      "zai:default": {
-        "provider": "zai",
-        "mode": "api_key"
-      }
-    }
-  },
-  "hooks": {
-    "internal": {
-      "enabled": true,
-      "entries": {
-        "command-logger": {
-          "enabled": true
-        },
-        "session-memory": {
-          "enabled": true
-        },
-        "bootstrap-extra-files": {
-          "enabled": true
-        },
-        "boot-md": {
-          "enabled": true
-        }
+        "shasum": "5ef5f6ef972d90b43091c79e8a1038a3052cc1f5",
+        "resolvedAt": "2026-04-14T12:21:23.090Z",
+        "installedAt": "2026-04-14T12:21:23.090Z"
+      },
+      "openclaw-guardian-plugin": {
+        "source": "npm",
+        "spec": "@lark-tns/openclaw-guardian-plugin",
+        "installPath": "/home/gem/workspace/agent/extensions/openclaw-guardian-plugin",
+        "version": "2026.4.19",
+        "resolvedName": "@lark-tns/openclaw-guardian-plugin",
+        "resolvedVersion": "2026.4.19",
+        "resolvedSpec": "@lark-tns/openclaw-guardian-plugin@2026.4.19",
+        "integrity": "sha512-gntLdoDkduj0BUQPPuCutTS6TxoaNgmYOdBnT2QZh81KOMWjx8Q6D2liKrsE9N+tMla/I8X727vtuChDno5Ryg==",
+        "shasum": "b6ff207400aa29943d399bf14cc87b20ac536c21",
+        "resolvedAt": "2026-04-21T15:03:23.594Z",
+        "installedAt": "2026-04-21T15:03:24.058Z"
       }
     }
   }

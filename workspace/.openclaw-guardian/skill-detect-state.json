@@ -118,5 +118,11 @@
     "skill_hash": "11e0b21a06b7aac884fd9c893b7967e432906c9b36c50b713f4e89a15b2d7f63",
     "is_detected": true,
     "last_detect_ts": 1776914124605
+  },
+  "karpathy-llm-wiki": {
+    "skill_name": "karpathy-llm-wiki",
+    "skill_hash": "622bdfb7a923dc2e1388c8d91e7cbdd7c83ace5c9274dcf7275edefe54dd75a0",
+    "is_detected": true,
+    "last_detect_ts": 1776932019112
   }
 }
