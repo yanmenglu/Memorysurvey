@@ -44,7 +44,7 @@
       "name": "秘书龙虾-待办提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879173,
-      "updatedAtMs": 1776854181150,
+      "updatedAtMs": 1776920734791,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 9-18 * * 1-5",
@@ -64,11 +64,11 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1776906251703,
-        "lastRunAtMs": 1776854135996,
+        "nextRunAtMs": 1776922451703,
+        "lastRunAtMs": 1776920651709,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 45154,
+        "lastDurationMs": 83082,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
@@ -144,6 +144,48 @@
         "lastRunStatus": "ok",
         "lastStatus": "ok",
         "lastDurationMs": 52971,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "6666a824-10bd-49ce-8a72-92d030166633",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "每日早间播报",
+      "description": "每天9:30播报深圳天气和待办事项",
+      "enabled": true,
+      "createdAtMs": 1776906323331,
+      "updatedAtMs": 1776907848183,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 1 * * *",
+        "tz": "UTC"
+      },
+      "sessionTarget": "session:agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "现在是北京时间早上9:30，请执行每日早间播报：\n1. 查询深圳今日天气（用 miaoda-web-search 搜索\"深圳今天天气\"）\n2. 查看飞书日历今日日程（用 feishu_calendar_event list）\n3. 整理成简洁的播报格式发送给用户\n\n格式参考：\n☀️ 早安播报\n📅 日期：xxx\n🌡️ 天气：xxx\n📅 今日日程：xxx（如果没有就写\"今天没有日程安排\"）",
+        "toolsAllow": [
+          "miaoda-studio-cli",
+          "feishu_calendar_event",
+          "feishu_calendar_calendar",
+          "message"
+        ]
+      },
+      "delivery": {
+        "mode": "announce",
+        "to": "ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1776994200000,
+        "lastRunAtMs": 1776907800003,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 48180,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
