@@ -8,7 +8,7 @@
       "name": "每日记忆总结",
       "enabled": true,
       "createdAtMs": 1774153243813,
-      "updatedAtMs": 1776867194366,
+      "updatedAtMs": 1776953560894,
       "schedule": {
         "kind": "cron",
         "expr": "0 22 * * *",
@@ -27,11 +27,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1776953465955,
-        "lastRunAtMs": 1776867065956,
+        "nextRunAtMs": 1777039865955,
+        "lastRunAtMs": 1776953465957,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 128410,
+        "lastDurationMs": 94937,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
@@ -44,7 +44,7 @@
       "name": "秘书龙虾-待办提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879173,
-      "updatedAtMs": 1776906300547,
+      "updatedAtMs": 1777008914545,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 9-18 * * 1-5",
@@ -64,11 +64,11 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1776908051703,
-        "lastRunAtMs": 1776906251714,
+        "nextRunAtMs": 1777010651703,
+        "lastRunAtMs": 1777008851705,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 48833,
+        "lastDurationMs": 62840,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
@@ -81,7 +81,7 @@
       "name": "秘书龙虾-晚间提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879244,
-      "updatedAtMs": 1776872109744,
+      "updatedAtMs": 1776958515624,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 19-23 * * 1-5",
@@ -101,11 +101,11 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1776942241582,
-        "lastRunAtMs": 1776872041583,
+        "nextRunAtMs": 1777028641582,
+        "lastRunAtMs": 1776958441585,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 68161,
+        "lastDurationMs": 74039,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true
@@ -119,7 +119,7 @@
       "description": "每个工作日早上10点(北京时间)抓取SK海力士最新数据分析并提醒用户",
       "enabled": true,
       "createdAtMs": 1776878958438,
-      "updatedAtMs": 1776881116198,
+      "updatedAtMs": 1776967527265,
       "schedule": {
         "kind": "cron",
         "expr": "0 2 * * 1-5",
@@ -139,13 +139,90 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1776967463221,
-        "lastRunAtMs": 1776881063227,
+        "nextRunAtMs": 1777226663221,
+        "lastRunAtMs": 1776967463223,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 52971,
+        "lastDurationMs": 64042,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "6666a824-10bd-49ce-8a72-92d030166633",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "每日早间播报",
+      "description": "每天9:30播报深圳天气和待办事项",
+      "enabled": true,
+      "createdAtMs": 1776906323331,
+      "updatedAtMs": 1776994253375,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 1 * * *",
+        "tz": "UTC"
+      },
+      "sessionTarget": "session:agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "现在是北京时间早上9:30，请执行每日早间播报：\n1. 查询深圳今日天气（用 miaoda-web-search 搜索\"深圳今天天气\"）\n2. 查看飞书日历今日日程（用 feishu_calendar_event list）\n3. 整理成简洁的播报格式发送给用户\n\n格式参考：\n☀️ 早安播报\n📅 日期：xxx\n🌡️ 天气：xxx\n📅 今日日程：xxx（如果没有就写\"今天没有日程安排\"）",
+        "toolsAllow": [
+          "miaoda-studio-cli",
+          "feishu_calendar_event",
+          "feishu_calendar_calendar",
+          "message"
+        ]
+      },
+      "delivery": {
+        "mode": "announce",
+        "to": "ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1777080600000,
+        "lastRunAtMs": 1776994200003,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 53372,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "6d640980-67bf-4719-9612-b42676ad5171",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "每日MVP方案文档提醒",
+      "enabled": true,
+      "createdAtMs": 1777008844830,
+      "updatedAtMs": 1777008962232,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 2 * * *",
+        "tz": "UTC",
+        "staggerMs": 900000
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请以用户身份发送消息到飞书群 oc_0dd94eb35eda92425bbdae25c0a552dc，内容如下：\n\n大家早上好 ☀️\n请记得更新 MVP 方案文档：https://acn538b0ot9x.feishu.cn/docx/PPZid3ZWwocZMyxzoopcU6uHndf\n\n使用 feishu_im_user_message 工具，action=send，receive_id_type=chat_id，receive_id=oc_0dd94eb35eda92425bbdae25c0a552dc，msg_type=text，content 为 JSON 格式的文本消息。",
+        "timeoutSeconds": 120
+      },
+      "delivery": {
+        "mode": "none"
+      },
+      "state": {
+        "nextRunAtMs": 1777082627013,
+        "lastRunAtMs": 1777008899414,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 62818,
+        "lastDelivered": false,
+        "lastDeliveryStatus": "not-delivered",
         "consecutiveErrors": 0
       }
     }

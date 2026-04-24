@@ -44,7 +44,7 @@
       "name": "秘书龙虾-待办提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879173,
-      "updatedAtMs": 1776940548200,
+      "updatedAtMs": 1777008914545,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 9-18 * * 1-5",
@@ -64,11 +64,11 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1776992651703,
-        "lastRunAtMs": 1776940451706,
+        "nextRunAtMs": 1777010651703,
+        "lastRunAtMs": 1777008851705,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 96494,
+        "lastDurationMs": 62840,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
@@ -157,7 +157,7 @@
       "description": "每天9:30播报深圳天气和待办事项",
       "enabled": true,
       "createdAtMs": 1776906323331,
-      "updatedAtMs": 1776907848183,
+      "updatedAtMs": 1776994253375,
       "schedule": {
         "kind": "cron",
         "expr": "30 1 * * *",
@@ -181,14 +181,51 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1776994200000,
-        "lastRunAtMs": 1776907800003,
+        "nextRunAtMs": 1777080600000,
+        "lastRunAtMs": 1776994200003,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 48180,
+        "lastDurationMs": 53372,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "6d640980-67bf-4719-9612-b42676ad5171",
+      "agentId": "main",
+      "sessionKey": "agent:main:feishu:direct:ou_0ab8ee0d3dc3765fcfb148c73c5b531e",
+      "name": "每日MVP方案文档提醒",
+      "enabled": true,
+      "createdAtMs": 1777008844830,
+      "updatedAtMs": 1777009047028,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 2 * * *",
+        "tz": "UTC",
+        "staggerMs": 900000
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请使用 message 工具（action=send）发送消息到飞书群 chat:oc_0dd94eb35eda92425bbdae25c0a552dc，内容为：\n\n大家早上好 ☀️\n请记得更新 MVP 方案文档：https://acn538b0ot9x.feishu.cn/docx/PPZid3ZWwocZMyxzoopcU6uHndf\n\n注意：用 message 工具，不要用 feishu_im_user_message。target 填 chat:oc_0dd94eb35eda92425bbdae25c0a552dc。",
+        "timeoutSeconds": 120
+      },
+      "delivery": {
+        "mode": "none"
+      },
+      "state": {
+        "nextRunAtMs": 1777082627013,
+        "lastRunAtMs": 1777008989859,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 57169,
+        "lastDelivered": false,
+        "lastDeliveryStatus": "not-delivered",
+        "consecutiveErrors": 1,
+        "lastError": "⚠️ ✉️ Message failed",
+        "lastDeliveryError": "⚠️ ✉️ Message failed"
       }
     }
   ]

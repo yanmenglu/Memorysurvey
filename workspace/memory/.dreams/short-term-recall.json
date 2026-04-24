@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-04-23T15:34:48.517Z",
+  "updatedAt": "2026-04-24T02:04:45.649Z",
   "entries": {
     "memory:memory/2026-03-30.md:1:22": {
       "key": "memory:memory/2026-03-30.md:1:22",
@@ -9,15 +9,14 @@
       "endLine": 22,
       "source": "memory",
       "snippet": "# 2026-03-30 日志 ## 待办事项 ### 工作相关 1. **[高优先级]** 把周六开会的内容todo项发出来 ⏳ 2. **[已完成]** 与@马莉 沟通公积金以及社保缴税的问题 ✅ 3. **[待办]** 进一步细化记忆开发的流程和研发路径 ⏳ 4. **[待办]** 优化技术框架的细节 ⏳ --- ## 进度更新 - **12:45** - 第2项（马莉沟通）已完成 ✅ - **12:45** - 第1项标记为高优先级 🔥 ## 备注 - 以上待办来自群聊讨论 - 创建时间：2026-03-30 09:20 - **飞书文档**：[📋 2026-03-30 待办清单](https://www.feishu.cn/docx/YBrTdkJaPojI4yx9cPWc2ffjn16) - 完成进度：1/4（25%）",
-      "recallCount": 55,
+      "recallCount": 56,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 49.402707712532795,
+      "totalScore": 50.29781477386846,
       "maxScore": 0.9050034281769315,
       "firstRecalledAt": "2026-04-17T06:05:41.817Z",
-      "lastRecalledAt": "2026-04-23T15:34:48.517Z",
+      "lastRecalledAt": "2026-04-24T02:04:45.649Z",
       "queryHashes": [
-        "ceeb7b84f199",
         "118873a7038b",
         "99b0ee30a94b",
         "f6f7d5b028e3",
@@ -48,14 +47,16 @@
         "42b7e67b7bf3",
         "a38bb4bfdc4b",
         "2c3f1802b110",
-        "f97516efb0d0"
+        "f97516efb0d0",
+        "3109b97d00cc"
       ],
       "recallDays": [
         "2026-04-17",
         "2026-04-20",
         "2026-04-21",
         "2026-04-22",
-        "2026-04-23"
+        "2026-04-23",
+        "2026-04-24"
       ],
       "conceptTags": [
         "1/4",
@@ -314,13 +315,13 @@
       "endLine": 33,
       "source": "memory",
       "snippet": "- 待办提醒和晚间提醒均因飞书授权过期无法获取真实数据 - 晚间提醒正常发送了基于记忆的通用提醒 - 待办：Gateway重启（达尔文Skill）、飞书授权 ## 值得注意 - 首形科技数据有更新，MEMORY.md中部分硬件参数需修正（26→42电机） - 林夕对股票投资有兴趣，持有SK海力士仓位 - 飞书授权连续多天过期，影响Cron服务质量",
-      "recallCount": 20,
+      "recallCount": 21,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 17.80881672046158,
+      "totalScore": 18.699283906291452,
       "maxScore": 0.8904671858298734,
       "firstRecalledAt": "2026-04-22T14:34:52.850Z",
-      "lastRecalledAt": "2026-04-23T15:34:48.517Z",
+      "lastRecalledAt": "2026-04-24T02:04:45.649Z",
       "queryHashes": [
         "6733afc26105",
         "7a79bf597b6c",
@@ -340,11 +341,13 @@
         "42b7e67b7bf3",
         "a38bb4bfdc4b",
         "2c3f1802b110",
-        "f97516efb0d0"
+        "f97516efb0d0",
+        "3109b97d00cc"
       ],
       "recallDays": [
         "2026-04-22",
-        "2026-04-23"
+        "2026-04-23",
+        "2026-04-24"
       ],
       "conceptTags": [
         "gateway",
