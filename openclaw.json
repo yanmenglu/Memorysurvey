@@ -856,7 +856,7 @@
       },
       "openclaw-mem0-plugin": {
         "source": "npm",
-        "spec": "@shareclz/openclaw-mem0-plugin@1.1.2",
+        "spec": "@shareclz/openclaw-mem0-plugin",
         "installPath": "./extensions/openclaw-mem0-plugin",
         "version": "1.1.2",
         "resolvedName": "@shareclz/openclaw-mem0-plugin",
@@ -869,16 +869,14 @@
       },
       "openclaw-extension-miaoda": {
         "source": "npm",
-        "spec": "@lark-apaas/openclaw-extension-miaoda@1.0.10",
+        "spec": "@lark-apaas/openclaw-extension-miaoda",
         "installPath": "./extensions/openclaw-extension-miaoda",
-        "version": "1.0.10",
+        "version": "1.0.14",
         "resolvedName": "@lark-apaas/openclaw-extension-miaoda",
-        "resolvedVersion": "1.0.10",
-        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.10",
-        "integrity": "sha512-aWXIBdzcjUQAdthiUjLhgGp8G0TMVB3wpAzR3wjscDRX7XAo1zhpmcWkBM0JNdrle1i3e5eB4hxVcLfn1yooNw==",
-        "shasum": "5ef5f6ef972d90b43091c79e8a1038a3052cc1f5",
-        "resolvedAt": "2026-04-14T12:21:23.090Z",
-        "installedAt": "2026-04-14T12:21:23.090Z"
+        "resolvedVersion": "1.0.14",
+        "resolvedSpec": "@lark-apaas/openclaw-extension-miaoda@1.0.14",
+        "integrity": "sha512-saxgxvDDbO2acdEMXEC7w51lFQmF8sxruaP/lCvlPWG8QTFWGv9/klm5mrusyc/Wx2KvumX16GqCr78Je2MyEg==",
+        "shasum": "7bfe422b1e25c82c2dbd207ea08a6e7982b32160"
       },
       "openclaw-guardian-plugin": {
         "source": "npm",
