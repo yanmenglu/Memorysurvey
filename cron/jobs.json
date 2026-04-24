@@ -8,7 +8,7 @@
       "name": "每日记忆总结",
       "enabled": true,
       "createdAtMs": 1774153243813,
-      "updatedAtMs": 1776953560894,
+      "updatedAtMs": 1777040020558,
       "schedule": {
         "kind": "cron",
         "expr": "0 22 * * *",
@@ -27,11 +27,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1777039865955,
-        "lastRunAtMs": 1776953465957,
+        "nextRunAtMs": 1777126265955,
+        "lastRunAtMs": 1777039865957,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 94937,
+        "lastDurationMs": 154601,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
@@ -81,7 +81,7 @@
       "name": "秘书龙虾-晚间提醒-每半小时",
       "enabled": true,
       "createdAtMs": 1774849879244,
-      "updatedAtMs": 1777037776665,
+      "updatedAtMs": 1777044925858,
       "schedule": {
         "kind": "cron",
         "expr": "0,30 19-23 * * 1-5",
@@ -101,11 +101,11 @@
         "to": "oc_09572393533c380c87a5b9e638cd4a96"
       },
       "state": {
-        "nextRunAtMs": 1777039441582,
-        "lastRunAtMs": 1777037641584,
+        "nextRunAtMs": 1777287841582,
+        "lastRunAtMs": 1777044841584,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 135081,
+        "lastDurationMs": 84274,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-04-24T13:05:08.300Z",
+  "updatedAt": "2026-04-24T15:34:58.434Z",
   "entries": {
     "memory:memory/2026-03-30.md:1:22": {
       "key": "memory:memory/2026-03-30.md:1:22",
@@ -9,17 +9,14 @@
       "endLine": 22,
       "source": "memory",
       "snippet": "# 2026-03-30 日志 ## 待办事项 ### 工作相关 1. **[高优先级]** 把周六开会的内容todo项发出来 ⏳ 2. **[已完成]** 与@马莉 沟通公积金以及社保缴税的问题 ✅ 3. **[待办]** 进一步细化记忆开发的流程和研发路径 ⏳ 4. **[待办]** 优化技术框架的细节 ⏳ --- ## 进度更新 - **12:45** - 第2项（马莉沟通）已完成 ✅ - **12:45** - 第1项标记为高优先级 🔥 ## 备注 - 以上待办来自群聊讨论 - 创建时间：2026-03-30 09:20 - **飞书文档**：[📋 2026-03-30 待办清单](https://www.feishu.cn/docx/YBrTdkJaPojI4yx9cPWc2ffjn16) - 完成进度：1/4（25%）",
-      "recallCount": 68,
+      "recallCount": 73,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 61.024205263266175,
+      "totalScore": 65.49307536618443,
       "maxScore": 0.9050034281769315,
       "firstRecalledAt": "2026-04-17T06:05:41.817Z",
-      "lastRecalledAt": "2026-04-24T13:05:08.300Z",
+      "lastRecalledAt": "2026-04-24T15:34:58.434Z",
       "queryHashes": [
-        "2f7e82cfc724",
-        "6733afc26105",
-        "7a79bf597b6c",
         "1027e7aa63fc",
         "fcc9230ec605",
         "ecdba2814798",
@@ -48,7 +45,10 @@
         "80837f542c57",
         "82d797d2b766",
         "b186698e6cc3",
-        "2ac04f44ec4b"
+        "2ac04f44ec4b",
+        "51a7a95de346",
+        "ec119d091cbb",
+        "51f5fba775f8"
       ],
       "recallDays": [
         "2026-04-17",
@@ -285,18 +285,20 @@
       "endLine": 529,
       "source": "memory",
       "snippet": "- ✅ 每日任务清单（56 天） - ✅ 里程碑与验收标准 - ✅ 风险管理策略 - ✅ 快速启动脚本（`quick_start.sh`） **8 周路线图**： ``` Week 1-2: Phase 1 - Hindsight 基础集成（15 天） ├─ Day 1-2: 环境准备 ├─ Day 3-4: Hindsight 部署 ├─ Day 5-6: 六维度数据模型 ├─ Day 7-8: TEMPR 检索集成 ├─ Day 9-10: Emotion2Vec 集成 ├─ Day 11-12: 性能测试 └─ Day 13-15: 文档与部署脚本 Week 3-4: Phase 2 - 多模态扩展（14 天） Week 5-6: Phase 3 - 记忆演化（14 天） Week 7-8: Phase 4 - 三层闭环（13 天） ``` **性能目标**： - Retain 延迟：<150ms - Recall 延迟：<200ms - 端到端延迟：<300ms --- ### 7. 环境检查报告 **文档位置**：`memory/2026-04-06-environment-check.md` **文档大小**：7,389 字节 **检查结果**： | 组件 | 状态 | 说明 | |------|------|------| | **Python** | ✅ 3.12.3 | 满足要求 | | **Git** | ✅ 已安装 | 满足要求 | | **Docker** | ❌ 未安装 | **阻塞项** ⭐ | | *",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.8538220888208676,
-      "maxScore": 0.8538220888208676,
+      "totalScore": 1.7078480411079535,
+      "maxScore": 0.8540259522870859,
       "firstRecalledAt": "2026-04-22T13:05:03.249Z",
-      "lastRecalledAt": "2026-04-22T13:05:03.249Z",
+      "lastRecalledAt": "2026-04-24T15:05:12.311Z",
       "queryHashes": [
-        "55929a6a05a7"
+        "55929a6a05a7",
+        "7ad37b0ccd33"
       ],
       "recallDays": [
-        "2026-04-22"
+        "2026-04-22",
+        "2026-04-24"
       ],
       "conceptTags": [
         "quick-start.sh",
@@ -316,13 +318,13 @@
       "endLine": 33,
       "source": "memory",
       "snippet": "- 待办提醒和晚间提醒均因飞书授权过期无法获取真实数据 - 晚间提醒正常发送了基于记忆的通用提醒 - 待办：Gateway重启（达尔文Skill）、飞书授权 ## 值得注意 - 首形科技数据有更新，MEMORY.md中部分硬件参数需修正（26→42电机） - 林夕对股票投资有兴趣，持有SK海力士仓位 - 飞书授权连续多天过期，影响Cron服务质量",
-      "recallCount": 31,
+      "recallCount": 35,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 27.603955764590186,
-      "maxScore": 0.8904671858298734,
+      "totalScore": 31.165879999682403,
+      "maxScore": 0.8904856830874495,
       "firstRecalledAt": "2026-04-22T14:34:52.850Z",
-      "lastRecalledAt": "2026-04-24T13:05:08.300Z",
+      "lastRecalledAt": "2026-04-24T15:34:52.595Z",
       "queryHashes": [
         "6733afc26105",
         "7a79bf597b6c",
@@ -352,7 +354,10 @@
         "93ab68479938",
         "80837f542c57",
         "82d797d2b766",
-        "2ac04f44ec4b"
+        "2ac04f44ec4b",
+        "51a7a95de346",
+        "ec119d091cbb",
+        "51f5fba775f8"
       ],
       "recallDays": [
         "2026-04-22",
@@ -377,16 +382,17 @@
       "endLine": 30,
       "source": "memory",
       "snippet": "# 2026-04-22 每日记忆 ## 会话摘要（5个会话） ### 1. 首形科技深度调研（DM，与林夕） - 林夕要求进一步调研首形科技 - 输出了完整调研报告，更新了多项数据： - A1轮融资数亿元（华控基金+互联网大厂联合领投，2026年4月） - 硬件更新：42组微型电机（之前记录26个）、200+微表情控制点 - 唇部10-DoF + 全脸25-DoF - Science Robotics封面（2026年1月） - 网易《逆水寒》合作（方承意机器人），Origin F1播放超3亿次 - 分析了首形科技与记忆系统的关联：缺长期记忆是切入点 ### 2. SK海力士股票讨论（群聊） - 林夕在群聊中讨论SK海力士，持有10%仓位 - 分析了SK海力士的投资前景（目标价154-170万韩元，HBM超级周期） - 林夕追问如何购买，提供了4种渠道： 1. A股中韩半导体ETF（513310）— 最简单 2. 港股通相关ETF 3. 美股ADR（待上市） 4. 直接买韩股正股（盈透/老虎） ### 3. 秘书龙虾 Cron 任务 - 待办提醒和晚间提醒均因飞书授权过期无法获取真实数据 - 晚间提醒正常发送了基于记忆的通用提醒 - 待办：Gateway重启（达尔文Skill）、飞书授权 ## 值得注意 - 首形科技数据有更新，MEMORY.md中部分硬件参数需修正（26→42电机）",
-      "recallCount": 4,
+      "recallCount": 5,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 3.4280475858680433,
+      "totalScore": 4.285076339966473,
       "maxScore": 0.8570287540984299,
       "firstRecalledAt": "2026-04-23T02:05:09.534Z",
-      "lastRecalledAt": "2026-04-24T13:05:08.300Z",
+      "lastRecalledAt": "2026-04-24T14:04:51.813Z",
       "queryHashes": [
         "ed5b893dedbf",
-        "2ac04f44ec4b"
+        "2ac04f44ec4b",
+        "51a7a95de346"
       ],
       "recallDays": [
         "2026-04-23",

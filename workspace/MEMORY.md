@@ -474,7 +474,24 @@ OpenClaw 采用**三层架构**：
 
 ---
 
-_最后更新：2026-04-23（每日记忆总结 Cron 任务）_
+_最后更新：2026-04-24（每日记忆总结 Cron 任务）_
+
+## 📈 近期进展（2026-04-24）
+
+### 群消息定时提醒配置
+- 设置了**每日 10:00 群提醒**（Cron Job: 6d640980-67bf-4719-9612-b42676ad5171）
+- 目标群：oc_0dd94eb35eda92425bbdae25c0a552dc
+- 内容：提醒群成员更新 MVP 方案文档
+- 文档：https://acn538b0ot9x.feishu.cn/docx/PPZid3ZWwocZMyxzoopcU6uHndf
+- 规则：**只在群里发每日 10 点提醒，不回复其他消息**
+- 技术细节：因 `feishu_im_user_message` 缺少 `im:message.send_as_user` 权限，改用 `message` 工具（机器人身份）发送
+- 林夕已将机器人拉入该群
+
+### 遗留问题（持续）
+- 飞书授权持续过期（多天）
+- Gateway 重启未完成（karpathy-llm-wiki + 达尔文 Skill 待生效）
+
+---
 
 ## 📈 近期进展（2026-04-23）
 
