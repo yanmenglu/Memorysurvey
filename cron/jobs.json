@@ -157,7 +157,7 @@
       "description": "每天9:30播报深圳天气和待办事项",
       "enabled": true,
       "createdAtMs": 1776906323331,
-      "updatedAtMs": 1776994253375,
+      "updatedAtMs": 1777080633026,
       "schedule": {
         "kind": "cron",
         "expr": "30 1 * * *",
@@ -181,11 +181,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1777080600000,
-        "lastRunAtMs": 1776994200003,
+        "nextRunAtMs": 1777167000000,
+        "lastRunAtMs": 1777080600004,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 53372,
+        "lastDurationMs": 33022,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
@@ -198,7 +198,7 @@
       "name": "每日MVP方案文档提醒",
       "enabled": true,
       "createdAtMs": 1777008844830,
-      "updatedAtMs": 1777009047028,
+      "updatedAtMs": 1777082698272,
       "schedule": {
         "kind": "cron",
         "expr": "0 2 * * *",
@@ -216,16 +216,16 @@
         "mode": "none"
       },
       "state": {
-        "nextRunAtMs": 1777082627013,
-        "lastRunAtMs": 1777008989859,
+        "nextRunAtMs": 1777169027013,
+        "lastRunAtMs": 1777082627018,
         "lastRunStatus": "error",
         "lastStatus": "error",
-        "lastDurationMs": 57169,
+        "lastDurationMs": 71254,
         "lastDelivered": false,
         "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 1,
-        "lastError": "⚠️ ✉️ Message failed",
-        "lastDeliveryError": "⚠️ ✉️ Message failed"
+        "consecutiveErrors": 2,
+        "lastDeliveryError": "⚠️ ✉️ Message failed",
+        "lastError": "⚠️ ✉️ Message failed"
       }
     }
   ]

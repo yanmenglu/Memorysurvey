@@ -117,7 +117,7 @@
     "skill_name": "socrates",
     "skill_hash": "11e0b21a06b7aac884fd9c893b7967e432906c9b36c50b713f4e89a15b2d7f63",
     "is_detected": true,
-    "last_detect_ts": 1777000747625
+    "last_detect_ts": 1777087264107
   },
   "karpathy-llm-wiki": {
     "skill_name": "karpathy-llm-wiki",
