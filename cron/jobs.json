@@ -8,7 +8,7 @@
       "name": "每日记忆总结",
       "enabled": true,
       "createdAtMs": 1774153243813,
-      "updatedAtMs": 1777040020558,
+      "updatedAtMs": 1777126384747,
       "schedule": {
         "kind": "cron",
         "expr": "0 22 * * *",
@@ -27,11 +27,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1777126265955,
-        "lastRunAtMs": 1777039865957,
+        "nextRunAtMs": 1777212665955,
+        "lastRunAtMs": 1777126265958,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 154601,
+        "lastDurationMs": 118789,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
